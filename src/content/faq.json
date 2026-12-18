@@ -1,0 +1,97 @@
+{
+  "seo": {
+    "title": "Frequently Asked Questions | RX Square",
+    "description": "Answers about RX Square insurance training, software development, exam preparation, pricing, batch schedules, corporate programs and support.",
+    "keywords": ["RX Square FAQ", "IC-38 questions", "insurance training FAQ", "software development FAQ"],
+    "canonical": "https://www.rxsquare.in/faq"
+  },
+  "hero": {
+    "eyebrow": "FAQ",
+    "title": "Frequently asked questions",
+    "subtitle": "Can't find your answer here? Call us or send a message — we reply within one business day."
+  },
+  "categories": [
+    {
+      "title": "Insurance Training",
+      "items": [
+        {
+          "question": "What is the IC-38 exam and who needs it?",
+          "answer": "IC-38 is the pre-recruitment exam required by IRDAI before anyone can be appointed as an insurance agent in India. It covers insurance fundamentals, products and regulation. Our IC-38 course prepares you completely, including registration support."
+        },
+        {
+          "question": "Are classes online or in a classroom?",
+          "answer": "Both. Classroom batches run at our Pune centre; live-online batches run evenings and weekends. Self-paced access with recordings is included in every enrolment."
+        },
+        {
+          "question": "Do you provide study material or is it extra?",
+          "answer": "All study material is included: printed handbooks, chapter summaries, flashcards and access to our question bank. There are no hidden charges beyond the course fee."
+        },
+        {
+          "question": "How do corporate batches work?",
+          "answer": "We start with a needs-analysis workshop with your L&D or agency team, design a syllabus around your products and systems, then deliver on-site or live online. You get per-participant scorecards after every module."
+        }
+      ]
+    },
+    {
+      "title": "Software Development",
+      "items": [
+        {
+          "question": "How much does custom insurance software cost?",
+          "answer": "An MVP such as an agent portal or claims tracker typically starts around ₹4.5L on a fixed-price model. Larger systems are quoted after a discovery workshop — usually a dedicated team at ₹2.2L/month. Every quote includes a full scope document."
+        },
+        {
+          "question": "How long does a project take?",
+          "answer": "MVPs take 8–12 weeks. You see a working demo within the first three weeks, and a staging environment stays live from week three onward so you can track progress continuously."
+        },
+        {
+          "question": "Who owns the code and data?",
+          "answer": "You do — contractually. We build on your cloud accounts where possible, and the codebase and data are yours with documented export processes."
+        },
+        {
+          "question": "What happens after launch?",
+          "answer": "Every project includes 12 months of free maintenance: bug fixes, security patches and minor updates. After that, most clients move to an annual support contract with SLA-backed response times."
+        }
+      ]
+    },
+    {
+      "title": "Exam Preparation",
+      "items": [
+        {
+          "question": "Are mock tests harder than the real exam?",
+          "answer": "Slightly, by design. Our students consistently report the real exam felt easier — that margin is what makes our 95% first-attempt pass rate possible."
+        },
+        {
+          "question": "How long do I get access?",
+          "answer": "Six months on Self-Study and Guided plans, twelve months on the IRDAI Assistant Manager pack. Extensions are available at a small renewal fee."
+        },
+        {
+          "question": "Do I need to install anything?",
+          "answer": "No. The practice platform runs in any modern browser — phone, tablet or laptop — and your progress syncs across devices automatically."
+        }
+      ]
+    },
+    {
+      "title": "General",
+      "items": [
+        {
+          "question": "Where is RX Square based?",
+          "answer": "Our office is in Baner, Pune, Maharashtra. Software clients and remote students are served across India; corporate training is delivered on-site nationwide."
+        },
+        {
+          "question": "How do I get a quote?",
+          "answer": "Use our three-step enquiry form — it takes two minutes and asks exactly the questions we need. You'll hear back within one business day."
+        },
+        {
+          "question": "Do you offer refunds?",
+          "answer": "Training courses can be rescheduled or refunded up to 7 days before the batch starts. Digital products (test series, question banks) can be tried free first via sample tests, so they're non-refundable after access begins."
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Still have questions?",
+    "subtitle": "Our team answers every message personally, usually the same day.",
+    "primaryCta": { "label": "Contact us", "href": "/contact" },
+    "secondaryCta": { "label": "Start an enquiry", "href": "/enquiry" }
+  }
+}

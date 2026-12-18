@@ -1,0 +1,54 @@
+{
+  "seo": {
+    "title": "Our Services — Insurance Training, Software & Exam Prep | RX Square",
+    "description": "Explore RX Square's three service lines: IC-38 and IRDAI insurance training, custom insurance software development, and complete exam preparation with mock tests and question banks.",
+    "keywords": ["insurance training services", "insurance software development", "exam preparation services", "POSP training", "agent portals"],
+    "canonical": "https://www.rxsquare.in/services"
+  },
+  "hero": {
+    "eyebrow": "Services",
+    "title": "Training, technology and test mastery — together",
+    "subtitle": "One company, three deeply specialised practices. Pick one, or combine them into a complete insurance capability for your business.",
+    "image": "https://images.pexels.com/photos/7698712/pexels-photo-7698712.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "imageAlt": "RX Square team discussing service offerings around a whiteboard"
+  },
+  "services": [
+    {
+      "icon": "GraduationCap",
+      "title": "Insurance Training",
+      "description": "IC-38 and IRDAI pre-recruitment training, POSP certification, claims and underwriting workshops, and corporate batches designed around your products.",
+      "href": "/training",
+      "features": ["IC-38 pre-recruitment", "POSP certification", "Corporate & agency batches", "Claims & underwriting workshops"]
+    },
+    {
+      "icon": "Code2",
+      "title": "Software Development",
+      "description": "Policy management systems, agent portals, CRMs and mobile apps built by engineers who understand insurance workflows natively.",
+      "href": "/software-development",
+      "features": ["Policy management systems", "Agent & advisor portals", "CRM & lead automation", "Web and mobile apps"]
+    },
+    {
+      "icon": "BookOpenCheck",
+      "title": "Exam Preparation",
+      "description": "Exam-accurate mock tests, chapter-wise question banks, printed and digital study material, and analytics that tell you exactly what to revise.",
+      "href": "/exam-preparation",
+      "features": ["Full-length mock tests", "10,000+ question bank", "Chapter-wise study notes", "Performance analytics"]
+    }
+  ],
+  "approach": {
+    "eyebrow": "Our approach",
+    "title": "Specialised, not generalised",
+    "subtitle": "Each practice runs as a dedicated team with its own experts, playbooks and quality bar — but they share one insurance domain backbone, so training informs software and software informs exam content.",
+    "items": [
+      { "icon": "Users", "title": "Domain-expert faculty", "description": "Trainers and engineers with real insurance industry experience, not textbook-only knowledge." },
+      { "icon": "GitBranch", "title": "Practices that talk", "description": "Our software team encodes the same rules our trainers teach — compliance, commissions, claims." },
+      { "icon": "BarChart3", "title": "Measured outcomes", "description": "Pass rates, sprint velocity and support SLAs are tracked and reported — no vanity metrics." }
+    ]
+  },
+  "cta": {
+    "title": "Not sure which service fits?",
+    "subtitle": "Take our 60-second enquiry flow and we'll recommend the right starting point.",
+    "primaryCta": { "label": "Start your enquiry", "href": "/enquiry" },
+    "secondaryCta": { "label": "Talk to us", "href": "/contact" }
+  }
+}

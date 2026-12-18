@@ -1,0 +1,150 @@
+{
+  "seo": {
+    "title": "RX Square — Insurance Training, Software Development & Exam Prep",
+    "description": "Train. Build. Succeed. RX Square delivers IC-38 and IRDAI insurance training, custom insurance software and complete exam preparation question banks for agents, advisors and insurers.",
+    "keywords": ["insurance training institute", "IC-38 coaching", "insurance software company", "IRDAI mock tests", "POSP training"],
+    "canonical": "https://www.rxsquare.in/"
+  },
+  "hero": {
+    "badge": "5+ years of training & technology excellence",
+    "titleLine1": "Train. Build.",
+    "titleLine2": "Succeed.",
+    "subtitle": "RX Square is your single partner for insurance training, custom software and exam preparation — trusted by 1000+ students and 50+ businesses across India.",
+    "primaryCta": { "label": "Get a Quote", "href": "/enquiry" },
+    "secondaryCta": { "label": "Explore Training", "href": "/training" },
+    "image": "https://images.pexels.com/photos/7108454/pexels-photo-7108454.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "imageAlt": "Insurance professionals collaborating in a modern training session"
+  },
+  "stats": [
+    { "value": 5, "suffix": "+", "label": "Years of Experience" },
+    { "value": 1000, "suffix": "+", "label": "Students Trained" },
+    { "value": 50, "suffix": "+", "label": "Projects Delivered" },
+    { "value": 95, "suffix": "%", "label": "Exam Success Rate" }
+  ],
+  "servicesIntro": {
+    "eyebrow": "What we do",
+    "title": "Three ways we move you forward",
+    "subtitle": "Whether you're launching an insurance career, digitising an insurance business or preparing for an exam — we've built the path."
+  },
+  "whyChoose": {
+    "eyebrow": "Why RX Square",
+    "title": "A partner that knows insurance inside-out",
+    "subtitle": "We're not a generic agency or a generic IT shop. We live at the intersection of insurance and technology.",
+    "items": [
+      {
+        "icon": "GraduationCap",
+        "title": "Certified trainers",
+        "description": "Our faculty includes ex-IRDAI examiners and senior underwriters with 15+ years of field experience."
+      },
+      {
+        "icon": "Code2",
+        "title": "Insurance-first software",
+        "description": "Policy admin, claims and CRM systems built by teams who understand commissions, riders and renewal cycles."
+      },
+      {
+        "icon": "Target",
+        "title": "95% first-attempt pass rate",
+        "description": "Our mock tests mirror the real IC-38 pattern, and students who complete our test series pass on the first try."
+      },
+      {
+        "icon": "Handshake",
+        "title": "Long-term partnerships",
+        "description": "80% of our revenue comes from repeat clients — corporate batches, annual software contracts and exam seasons."
+      },
+      {
+        "icon": "Clock",
+        "title": "Flexible learning modes",
+        "description": "Classroom, live online and self-paced options with weekend and evening batches for working professionals."
+      },
+      {
+        "icon": "ShieldCheck",
+        "title": "Post-support that lasts",
+        "description": "Placement assistance for students, 12 months free maintenance on software and lifetime question-bank updates."
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "How it works",
+    "title": "From first call to lasting results",
+    "subtitle": "A simple, transparent four-step process — whether you're enrolling in a course or commissioning software.",
+    "steps": [
+      { "step": "01", "title": "Discovery call", "description": "We understand your goals — a licence exam, a corporate batch or a software build — and recommend the right fit." },
+      { "step": "02", "title": "Custom plan", "description": "You get a clear proposal: syllabus or scope, timeline, pricing and milestones. No hidden costs, ever." },
+      { "step": "03", "title": "Execute & learn", "description": "Training sessions, sprints or test series begin. You get weekly progress reports at every stage." },
+      { "step": "04", "title": "Certify & support", "description": "Exam passed, software live, team upskilled. We stay available with support, updates and refreshers." }
+    ]
+  },
+  "coursesHighlight": {
+    "eyebrow": "Featured courses",
+    "title": "Popular insurance training programs",
+    "subtitle": "IC-38 pre-recruitment, POSP certification and corporate batches — with batch dates every month.",
+    "cta": { "label": "View all courses", "href": "/training" }
+  },
+  "softwareShowcase": {
+    "eyebrow": "Software we build",
+    "title": "Technology that runs insurance businesses",
+    "subtitle": "From policy management to agent portals — see what our engineering team delivers.",
+    "items": [
+      { "icon": "FileText", "title": "Policy Management", "description": "End-to-end policy issuance, renewals, endorsements and cancellations with audit trails." },
+      { "icon": "Users", "title": "Agent & Advisor Portals", "description": "Onboarding, commission tracking, lead pipelines and performance dashboards for distribution teams." },
+      { "icon": "MessageSquare", "title": "CRM & Lead Management", "description": "Capture, nurture and convert leads with automated follow-ups and WhatsApp integration." },
+      { "icon": "Smartphone", "title": "Mobile Apps", "description": "Customer-facing apps for policy viewing, premium payment, claims intimation and document vaults." }
+    ],
+    "cta": { "label": "Explore software services", "href": "/software-development" }
+  },
+  "testimonials": {
+    "eyebrow": "Testimonials",
+    "title": "What our students and clients say",
+    "items": [
+      {
+        "quote": "I failed IC-38 twice before joining RX Square. Their mock tests were harder than the real exam — when I finally sat for it, I finished 25 minutes early and passed with 82%.",
+        "name": "Priya Deshmukh",
+        "role": "Insurance Advisor, Pune"
+      },
+      {
+        "quote": "RX Square built our agent portal in 10 weeks. Commission disputes dropped to zero because everyone can see the calculation live. Genuinely impressed with their insurance domain knowledge.",
+        "name": "Rajesh Iyer",
+        "role": "COO, Meridian Life Brokers"
+      },
+      {
+        "quote": "We run quarterly POSP batches for 40+ advisors. The trainers make even underwriting concepts fun, and the pass rate in our last batch was 97%.",
+        "name": "Anita Sharma",
+        "role": "HR Head, SafeHarvest Insurance"
+      },
+      {
+        "quote": "Their question bank is the most accurate IC-38 resource I've used — the chapter-wise explanations save hours. I recommend it to every new agent in my team.",
+        "name": "Mohammed Farhan",
+        "role": "Agency Manager, Hyderabad"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Quick answers",
+    "items": [
+      {
+        "question": "Is IC-38 training available online?",
+        "answer": "Yes. All our courses run in classroom, live-online and self-paced modes. Live-online batches include interactive doubt-clearing sessions, and recordings are available for 90 days."
+      },
+      {
+        "question": "How long does a custom software project take?",
+        "answer": "A typical policy management or agent portal MVP takes 8–12 weeks. We share a detailed timeline with milestones after the discovery call, and most clients see a working demo within the first three weeks."
+      },
+      {
+        "question": "Do you help with exam registration?",
+        "answer": "Yes. We guide you through NISM and IRDAI registration, exam slot booking and documentation as part of every training program — at no extra cost."
+      },
+      {
+        "question": "What does the mock test series include?",
+        "answer": "Full-length exams that mirror the real pattern, chapter-wise tests, instant explanations for every question, performance analytics and unlimited attempts for 6 months."
+      }
+    ],
+    "cta": { "label": "See all FAQs", "href": "/faq" }
+  },
+  "finalCta": {
+    "title": "Ready to train, build or succeed?",
+    "subtitle": "Tell us what you need — a course seat, a software quote or a test series. We reply within one business day.",
+    "primaryCta": { "label": "Get a Free Quote", "href": "/enquiry" },
+    "secondaryCta": { "label": "Book a Free Demo", "href": "/contact" }
+  }
+}

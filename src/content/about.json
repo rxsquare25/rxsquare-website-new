@@ -1,0 +1,106 @@
+{
+  "seo": {
+    "title": "About RX Square — Train. Build. Succeed.",
+    "description": "RX Square's story: five years of insurance training, custom software development and exam preparation. Our mission, values, team and milestones.",
+    "keywords": ["about RX Square", "insurance training company Pune", "insurtech team"],
+    "canonical": "https://www.rxsquare.in/about"
+  },
+  "hero": {
+    "eyebrow": "About us",
+    "title": "Five years at the intersection of insurance and technology",
+    "subtitle": "RX Square started with a simple observation: insurance professionals needed better training, and insurance businesses needed better software — and almost nobody did both.",
+    "image": "https://images.pexels.com/photos/20752572/pexels-photo-20752572.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "imageAlt": "The RX Square team in a strategy discussion"
+  },
+  "story": {
+    "title": "Our story",
+    "paragraphs": [
+      "RX Square was founded in Pune in 2021 by a team that had spent years inside insurance companies — training agency forces, running operations and wrestling with software that never quite fit the domain. The founding insight was simple: the people who teach insurance should also understand the systems insurance runs on.",
+      "We began with IC-38 weekend batches in a rented classroom. Word spread — our first-attempt pass rates were unusually high because we taught understanding, not memorisation. Within two years, insurers and brokers were asking us to train their entire distribution teams.",
+      "The software side began the way most good software does: a client complained. Their commission disputes ate two finance staff full-time, and no off-the-shelf portal understood how insurance commissions actually work. We built one. It worked, disputes vanished, and a second practice was born.",
+      "Today, RX Square runs three specialised teams under one roof — training, software and exam preparation — serving 1000+ students and 50+ business clients. The name means what it has always meant to us: getting insurance right, from every square of the grid."
+    ]
+  },
+  "missionVision": {
+    "mission": {
+      "title": "Our mission",
+      "text": "To make quality insurance education and purpose-built technology accessible to every professional and business in India's insurance ecosystem — so that good advice reaches more families."
+    },
+    "vision": {
+      "title": "Our vision",
+      "text": "To be the most trusted name at the intersection of insurance and technology in India — the first call when someone wants to get licensed, get digital or get hired."
+    }
+  },
+  "timeline": {
+    "eyebrow": "Our journey",
+    "title": "Five years, five milestones",
+    "items": [
+      { "year": "2021", "title": "Founded in Pune", "text": "RX Square opens with weekend IC-38 batches — 14 students in the first cohort, 13 pass on their first attempt." },
+      { "year": "2022", "title": "100th student & first corporate client", "text": "Our exam-focused method attracts SafeHarvest Insurance, our first corporate batch partner with 40+ advisors per cohort." },
+      { "year": "2023", "title": "Software practice launches", "text": "The commission portal built for Meridian Life Brokers becomes our first software contract — the engineering team is formed." },
+      { "year": "2024", "title": "Question bank goes national", "text": "Our exam-prep platform crosses 10,000 questions and 5,000 users, with white-label rollouts for partner academies." },
+      { "year": "2025", "title": "50 projects & a bigger home", "text": "We deliver our 50th project, move into our Baner office with a dedicated training centre, and reach a team of 25." }
+    ]
+  },
+  "team": {
+    "eyebrow": "The team",
+    "title": "People who've done the work they now teach and build",
+    "members": [
+      {
+        "name": "Rahul Deshpande",
+        "role": "Founder & CEO",
+        "bio": "15 years in insurance distribution and agency development. Led training for two national insurers before founding RX Square.",
+        "image": "https://images.pexels.com/photos/4965009/pexels-photo-4965009.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+      },
+      {
+        "name": "Sunita Kulkarni",
+        "role": "Head of Training",
+        "bio": "Ex-IRDAI exam content reviewer with 18 years in life insurance. Designed the IC-38 methodology behind our 95% pass rate.",
+        "image": "https://images.pexels.com/photos/38758069/pexels-photo-38758069.png?auto=compress&cs=tinysrgb&h=650&w=940"
+      },
+      {
+        "name": "Vikram Rao",
+        "role": "Head of Engineering",
+        "bio": "Full-stack architect with 12 years in fintech and insurtech. Believes every system should model the domain it serves.",
+        "image": "https://images.pexels.com/photos/3932566/pexels-photo-3932566.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+      },
+      {
+        "name": "Prakash Nair",
+        "role": "Head of Exam Prep & Operations",
+        "bio": "Former underwriting and claims leader. Writes the fraud-detection module and keeps the question bank aligned to regulator updates.",
+        "image": "https://images.pexels.com/photos/36292200/pexels-photo-36292200.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+      }
+    ]
+  },
+  "values": {
+    "eyebrow": "Values",
+    "title": "How we work",
+    "items": [
+      { "icon": "ShieldCheck", "title": "Integrity first", "description": "We tell clients what they need to hear, not what they want to hear — even when it costs us a sale." },
+      { "icon": "Lightbulb", "title": "Understand before you build", "description": "Training or software, we start from how the domain actually works, not from assumptions." },
+      { "icon": "TrendingUp", "title": "Outcomes over output", "description": "Pass rates, dispute counts, settlement times. We report results, not activity." },
+      { "icon": "Users", "title": "Students and users are people", "description": "Every cohort member and every end-user is someone's career or workday. We design accordingly." }
+    ]
+  },
+  "achievements": {
+    "eyebrow": "Achievements",
+    "title": "Numbers we've earned",
+    "stats": [
+      { "value": 5, "suffix": "+", "label": "Years of experience" },
+      { "value": 1000, "suffix": "+", "label": "Students trained" },
+      { "value": 50, "suffix": "+", "label": "Projects delivered" },
+      { "value": 95, "suffix": "%", "label": "Exam success rate" }
+    ],
+    "highlights": [
+      "Recognised 'Emerging Insurtech Trainer' at the 2024 Pune Fintech Forum",
+      "ISO 9001:2015 certified training delivery processes",
+      "Empanelled training partner for three national insurers and two brokers"
+    ]
+  },
+  "cta": {
+    "title": "Come see what five years of focus looks like",
+    "subtitle": "Visit us, call us, or start with an enquiry — we'll show you around.",
+    "primaryCta": { "label": "Get in touch", "href": "/contact" },
+    "secondaryCta": { "label": "Explore services", "href": "/services" }
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "seo": {
+    "title": "Careers at RX Square — Join Our Team",
+    "description": "Open roles at RX Square: trainers, software engineers, content specialists and more. Build a career at the intersection of insurance and technology in Pune.",
+    "keywords": ["insurance trainer jobs", "software developer jobs Pune", "insurtech careers", "content writer insurance"],
+    "canonical": "https://www.rxsquare.in/careers"
+  },
+  "hero": {
+    "eyebrow": "Careers",
+    "title": "Build your career where insurance meets technology",
+    "subtitle": "We're a 25-person team in Pune that trains thousands and ships real software. If you like ownership, honest feedback and work that matters — talk to us.",
+    "image": "https://images.pexels.com/photos/7433869/pexels-photo-7433869.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "imageAlt": "RX Square team members collaborating in the office"
+  },
+  "perks": [
+    { "icon": "HeartHandshake", "title": "Own your work", "description": "Small team, no layer management. What you build or teach is visibly yours." },
+    { "icon": "GraduationCap", "title": "Learn constantly", "description": "Insurance certifications, conference budgets and internal knowledge sessions every month." },
+    { "icon": "Clock", "title": "Sane hours", "description": "Six-day week with genuine weekends, hybrid options and flexible start times." },
+    { "icon": "IndianRupee", "title": "Fair pay", "description": "Market-rate salaries reviewed twice a year, with performance bonuses in every role." }
+  ],
+  "filters": {
+    "departments": ["All", "Training", "Engineering", "Content", "Sales", "Operations"],
+    "types": ["All", "Full-time", "Part-time", "Internship"]
+  },
+  "jobs": [
+    {
+      "id": "insurance-trainer",
+      "title": "Insurance Trainer (IC-38 & POSP)",
+      "department": "Training",
+      "type": "Full-time",
+      "location": "Pune (Hybrid)",
+      "experience": "3+ years",
+      "description": "Lead IC-38 and POSP batches — both classroom in Pune and live-online — helping career switchers and fresh graduates clear their licensing exams with confidence.",
+      "responsibilities": [
+        "Deliver IC-38 and POSP sessions following our structured curriculum",
+        "Track cohort performance and personalise remediation for at-risk students",
+        "Contribute question items and chapter notes to our content team",
+        "Support corporate batch delivery, occasionally on-site at client offices"
+      ],
+      "requirements": [
+        "3+ years in insurance training, agency development or insurance sales",
+        "Hold a valid agent/POSP certification or be willing to certify in your first month",
+        "Strong classroom presence and fluency in English and Marathi or Hindi",
+        "Comfortable teaching on live-online platforms"
+      ]
+    },
+    {
+      "id": "fullstack-engineer",
+      "title": "Full-Stack Engineer (React / Node.js)",
+      "department": "Engineering",
+      "type": "Full-time",
+      "location": "Pune (Hybrid)",
+      "experience": "2–5 years",
+      "description": "Build insurance platforms end to end — policy admin, agent portals and claims tools — working directly with clients who know their domain deeply.",
+      "responsibilities": [
+        "Ship features across a React/Next.js frontend and Node.js/PostgreSQL backend",
+        "Translate insurance workflows (commissions, endorsements, claims) into clean domain models",
+        "Participate in two-week sprint demos with clients",
+        "Own quality: reviews, tests and monitoring for the features you ship"
+      ],
+      "requirements": [
+        "2–5 years of hands-on TypeScript, React and Node.js experience",
+        "Solid SQL and data-modelling fundamentals",
+        "Comfort with ambiguity and direct client interaction",
+        "Insurance/fintech experience is a plus, curiosity about the domain is a must"
+      ]
+    },
+    {
+      "id": "content-specialist",
+      "title": "Content Specialist — Insurance Exam Prep",
+      "department": "Content",
+      "type": "Full-time",
+      "location": "Remote (India)",
+      "experience": "2+ years",
+      "description": "Own the quality of our question bank and study material — writing questions, explanations and chapter notes that students across India rely on.",
+      "responsibilities": [
+        "Write and review exam-style questions with detailed explanations",
+        "Update chapters within 30 days of any IRDAI/NISM syllabus change",
+        "Simplify dense regulatory language into student-friendly notes",
+        "Coordinate with trainers on weak-topic analysis from student analytics"
+      ],
+      "requirements": [
+        "2+ years in content creation, ideally in ed-tech, finance or insurance",
+        "Excellent written English; ability to make difficult topics simple",
+        "Insurance certification (IC-38/POSP) strongly preferred",
+        "Comfortable working independently in a remote setup"
+      ]
+    },
+    {
+      "id": "business-development",
+      "title": "Business Development Executive",
+      "department": "Sales",
+      "type": "Full-time",
+      "location": "Pune (On-site)",
+      "experience": "1–3 years",
+      "description": "Grow our corporate training and software pipeline — meeting L&D heads, insurers and brokers, and guiding them from first call to signed proposal.",
+      "responsibilities": [
+        "Run discovery calls and demos for training and software services",
+        "Build proposals with our solution leads and own follow-through",
+        "Manage and grow a pipeline in a CRM with honest, weekly forecasting",
+        "Represent RX Square at insurance industry events"
+      ],
+      "requirements": [
+        "1–3 years in B2B sales, ed-tech or services selling",
+        "Clear, structured communication in English and Hindi/Marathi",
+        "Comfort learning insurance domain fundamentals fast",
+        "Disciplined CRM habits — we forecast from data, not vibes"
+      ]
+    },
+    {
+      "id": "student-success-intern",
+      "title": "Student Success Intern",
+      "department": "Operations",
+      "type": "Internship",
+      "location": "Pune (On-site)",
+      "experience": "0–1 years",
+      "description": "A 6-month internship supporting our students from enrolment to exam day — the front line of the RX Square experience, with a conversion path to a full-time role.",
+      "responsibilities": [
+        "Onboard new students: platform access, schedules and study plans",
+        "Track attendance and engagement; flag at-risk students to trainers",
+        "Coordinate exam registrations and slot bookings",
+        "Collect feedback after every batch and summarise it for the team"
+      ],
+      "requirements": [
+        "Final-year student or recent graduate in any discipline",
+        "Warm, patient phone and email communication",
+        "Basic spreadsheets and record-keeping discipline",
+        "Genuine interest in education or insurance as a career start"
+      ]
+    }
+  ],
+  "applicationNote": "Don't see your role? Send us your resume anyway — we hire good people when we meet them.",
+  "cta": {
+    "title": "Ready to join us?",
+    "subtitle": "Pick a role above and apply in two minutes. We respond to every application within five working days.",
+    "primaryCta": { "label": "Apply now", "href": "#openings" },
+    "secondaryCta": { "label": "Ask a question", "href": "/contact" }
+  }
+}

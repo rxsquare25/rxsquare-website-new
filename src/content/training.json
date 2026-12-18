@@ -1,0 +1,180 @@
+{
+  "seo": {
+    "title": "Insurance Training Courses — IC-38, IRDAI, POSP | RX Square",
+    "description": "IC-38 pre-recruitment, POSP certification, claims and underwriting training with classroom, online and corporate batch options. 95% first-attempt pass rate.",
+    "keywords": ["IC-38 training", "IRDAI exam coaching", "POSP certification course", "insurance agent training", "corporate insurance training"],
+    "canonical": "https://www.rxsquare.in/training"
+  },
+  "hero": {
+    "eyebrow": "Insurance Training",
+    "title": "Get licensed, certified and field-ready",
+    "subtitle": "Practical insurance training built around the exams that matter — taught by industry veterans, with batch dates every month.",
+    "image": "https://images.pexels.com/photos/40259557/pexels-photo-40259557.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "imageAlt": "Students participating in an interactive insurance training lecture"
+  },
+  "intro": {
+    "title": "Courses for every stage of an insurance career",
+    "subtitle": "From your first licence to specialised underwriting skills — every course includes study material, mock tests and exam registration guidance."
+  },
+  "courses": [
+    {
+      "slug": "ic38-pre-recruitment",
+      "title": "IC-38 Pre-Recruitment (Life, Health & General)",
+      "tagline": "Your mandatory first step to becoming a licensed insurance agent",
+      "description": "The complete IC-38 syllabus for life, health and general insurance — with 40 hours of structured training, chapter-wise tests, five full-length mocks and end-to-end exam registration support.",
+      "duration": "40 hours (3 weeks)",
+      "mode": "Classroom / Live Online / Self-paced",
+      "level": "Beginner",
+      "price": "₹4,999",
+      "image": "https://images.pexels.com/photos/7092523/pexels-photo-7092523.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "syllabus": [
+        "Indian insurance market: history, regulators and IRDAI's role",
+        "Principles of insurance: utmost good faith, insurable interest, indemnity",
+        "Life insurance products: term, endowment, ULIPs, annuities and riders",
+        "Health insurance: indemnity vs benefit policies, waiting periods, exclusions",
+        "General insurance: motor, fire, marine and personal accident",
+        "Policy documents, proposal forms and free-look provisions",
+        "Claims process: intimation, documentation, settlement and repudiation",
+        "Ethics, client needs analysis and the code of conduct"
+      ],
+      "highlights": [
+        "5 full-length mocks matching the real IC-38 pattern",
+        "Exam registration and slot-booking assistance included",
+        "Weekend and evening batches for working professionals",
+        "Certificate of completion + lifetime alumni group access"
+      ],
+      "batchDates": ["Every 1st Monday (online)", "Every 3rd Saturday (classroom, Pune)"],
+      "outcomes": [
+        "Pass the IC-38 exam on your first attempt",
+        "Understand every product you'll sell and its suitability",
+        "Complete the IRDAI licensing process with zero confusion"
+      ]
+    },
+    {
+      "slug": "posp-certification",
+      "title": "POSP Certification Training",
+      "tagline": "Become a Point of Sales Person in 5 days",
+      "description": "A focused POSP program covering the NISM-approved modules for selling simple, low-premium products — ideal for field executives, DSA partners and bank staff.",
+      "duration": "20 hours (5 days)",
+      "mode": "Classroom / Live Online",
+      "level": "Beginner",
+      "price": "₹2,499",
+      "image": "https://images.pexels.com/photos/6683580/pexels-photo-6683580.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "syllabus": [
+        "POSP scope: which products you can and cannot sell",
+        "Motor insurance essentials: third party, own damage, add-ons",
+        "Travel and personal accident policies",
+        "Simple health products: hospital cash, personal accident cover",
+        "Suitability, disclosures and prohibited practices",
+        "Documentation, KYC and the POSP code of conduct"
+      ],
+      "highlights": [
+        "Fast-track weekday and weekend batches",
+        "NISM exam registration handled for you",
+        "Practice portal with unlimited chapter tests",
+        "Onboarding kit: sales scripts and product one-pagers"
+      ],
+      "batchDates": ["Every 2nd Monday (online)", "Every 4th Monday (classroom, Pune)"],
+      "outcomes": [
+        "Clear the POSP certification exam confidently",
+        "Start selling motor, travel and simple health products legally",
+        "Build a base for upgrading to a full agent licence later"
+      ]
+    },
+    {
+      "slug": "claims-underwriting-masterclass",
+      "title": "Claims & Underwriting Masterclass",
+      "tagline": "Specialist skills for insurance operations professionals",
+      "description": "A deep-dive program for operations teams: risk assessment, medical and financial underwriting, claims adjudication, fraud red-flags and regulatory timelines.",
+      "duration": "30 hours (2 weeks)",
+      "mode": "Live Online / Corporate in-house",
+      "level": "Intermediate",
+      "price": "₹8,999",
+      "image": "https://images.pexels.com/photos/10341357/pexels-photo-10341357.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "syllabus": [
+        "Underwriting fundamentals: risk selection and rating factors",
+        "Medical underwriting: reports, tests and non-disclosure detection",
+        "Financial underwriting: income proof, sum-at-risk and reinsurance basics",
+        "Claims lifecycle: registration, investigation, assessment and settlement",
+        "Fraud indicators and SIU referral best practices",
+        "IRDAI timelines, grievance handling and ombudsman process"
+      ],
+      "highlights": [
+        "Taught by ex-underwriters with 15+ years in life and health",
+        "40+ real claim files worked through case-by-case",
+        "Regulatory updates session every quarter for alumni",
+        "Certificate recognised by our insurance partners"
+      ],
+      "batchDates": ["Quarterly — next batch: first Monday of the quarter"],
+      "outcomes": [
+        "Underwrite standard cases independently with correct risk loading",
+        "Adjudicate claims faster with fewer escalations",
+        "Spot fraud patterns before they cost your company"
+      ]
+    },
+    {
+      "slug": "corporate-batches",
+      "title": "Corporate & Agency Batch Training",
+      "tagline": "Upskill your entire distribution or operations team",
+      "description": "Custom-designed batches for insurers, brokers and aggregators: product-specific training, onboarding programs for new joiners and refresher modules aligned to your compliance calendar.",
+      "duration": "Custom (typically 2–6 weeks)",
+      "mode": "On-site / Live Online / Recorded",
+      "level": "All levels",
+      "price": "Custom quote",
+      "image": "https://images.pexels.com/photos/8441863/pexels-photo-8441863.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "syllabus": [
+        "Needs analysis and custom syllabus design for your products",
+        "New-joiner onboarding: products, processes and systems",
+        "Sales capability: needs-based selling and objection handling",
+        "Compliance refreshers: IRDAI circulars and code of conduct",
+        "Assessments with per-participant scorecards and HR reports"
+      ],
+      "highlights": [
+        "Delivered at your office or on our live platform",
+        "Cohort analytics shared with L&D after every module",
+        "Train-the-trainer options for internal teams",
+        "Discounted pricing for cohorts of 25+"
+      ],
+      "batchDates": ["Scheduled on demand — proposals within 48 hours"],
+      "outcomes": [
+        "A measurably stronger pass rate across your agency force",
+        "Faster onboarding and time-to-productivity for new hires",
+        "Documented compliance training for audits"
+      ]
+    }
+  ],
+  "whyTrain": {
+    "eyebrow": "Why train with us",
+    "title": "Built around the exam, shaped for the field",
+    "items": [
+      { "icon": "Award", "title": "95% first-attempt pass rate", "description": "Across 1000+ students in the last five years — verified against NISM and IRDAI results." },
+      { "icon": "CalendarDays", "title": "Batches every month", "description": "Never wait for a seat. New online cohorts start on the 1st and 3rd Monday of every month." },
+      { "icon": "BookOpen", "title": "Material included", "description": "Printed handbooks, chapter summaries, flashcards and our question bank — no hidden charges." },
+      { "icon": "Briefcase", "title": "Placement assistance", "description": "We connect graduating students to our partner insurers, brokers and aggregator firms." }
+    ]
+  },
+  "faq": [
+    {
+      "question": "What is the IC-38 exam passing score?",
+      "answer": "You need 40% to pass the IC-38 exam (17 of 50 questions). Our students average 72%, thanks to the full-length mock tests included in every batch."
+    },
+    {
+      "question": "Can I switch from classroom to online mode midway?",
+      "answer": "Yes, you can transfer between modes once per batch at no cost. Recordings and study material are identical across modes."
+    },
+    {
+      "question": "Do corporate batches cover our own products?",
+      "answer": "Absolutely. We start with a needs-analysis workshop with your L&D team and build the syllabus around your product portfolio, systems and compliance calendar."
+    },
+    {
+      "question": "Is the POSP certificate valid across insurers?",
+      "answer": "Yes. POSP certification is a standard regulated qualification, so once certified you can be onboarded by any insurer or broker as a Point of Sales Person."
+    }
+  ],
+  "cta": {
+    "title": "Seats fill fast — reserve yours",
+    "subtitle": "Talk to our counselling team about the right course and batch for you.",
+    "primaryCta": { "label": "Enquire about a course", "href": "/enquiry" },
+    "secondaryCta": { "label": "Book a free demo", "href": "/contact" }
+  }
+}

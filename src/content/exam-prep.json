@@ -1,0 +1,137 @@
+{
+  "seo": {
+    "title": "Insurance Exam Preparation — Mock Tests & Question Banks | RX Square",
+    "description": "IC-38, IRDAI and POSP exam preparation: full-length mock tests, 10,000+ chapter-wise questions, study material and analytics. 95% first-attempt success rate.",
+    "keywords": ["IC-38 mock test", "insurance exam question bank", "IRDAI exam preparation", "POSP mock test", "insurance study material"],
+    "canonical": "https://www.rxsquare.in/exam-preparation"
+  },
+  "hero": {
+    "eyebrow": "Exam Preparation",
+    "title": "Walk into the exam already knowing you'll pass",
+    "subtitle": "Exam-accurate mock tests, a 10,000+ question bank and smart revision tools — the same system behind our 95% first-attempt success rate.",
+    "image": "https://images.pexels.com/photos/7092577/pexels-photo-7092577.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "imageAlt": "Students taking a supervised practice exam in a classroom"
+  },
+  "offerings": {
+    "eyebrow": "What you get",
+    "title": "Everything between you and the pass certificate",
+    "items": [
+      { "icon": "Timer", "title": "Full-Length Mock Tests", "description": "Timed exams that mirror the real IC-38, IRDAI and POSP pattern — 50 questions, 60 minutes, negative-marking optional." },
+      { "icon": "Database", "title": "10,000+ Question Bank", "description": "Chapter-wise questions with instant explanations for every answer, updated after every IRDAI syllabus change." },
+      { "icon": "BookOpen", "title": "Study Material", "description": "Condensed chapter notes, formula and definition flashcards, and printed handbooks couriered to your door." },
+      { "icon": "LineChart", "title": "Performance Analytics", "description": "Chapter-wise accuracy heatmaps, time-per-question tracking and a readiness score before you book the real exam." },
+      { "icon": "RefreshCw", "title": "Unlimited Attempts", "description": "Retake every test as many times as you want for 6 months — questions reshuffle and explanations stay." },
+      { "icon": "Smartphone", "title": "Mobile-Friendly Practice", "description": "Practise in the metro, on a lunch break or between meetings — your progress syncs across devices." }
+    ]
+  },
+  "exams": {
+    "eyebrow": "Exam-wise packs",
+    "title": "Pick your exam",
+    "subtitle": "Each pack covers the complete official syllabus for its exam and is refreshed within 30 days of any regulator update.",
+    "items": [
+      {
+        "exam": "IC-38 (Life / Health / General)",
+        "questions": 4500,
+        "mocks": 15,
+        "price": "₹999",
+        "duration": "6 months access"
+      },
+      {
+        "exam": "POSP Certification",
+        "questions": 2000,
+        "mocks": 10,
+        "price": "₹599",
+        "duration": "6 months access"
+      },
+      {
+        "exam": "IRDAI Assistant Manager",
+        "questions": 3500,
+        "mocks": 20,
+        "price": "₹1,499",
+        "duration": "12 months access"
+      }
+    ]
+  },
+  "sampleQuestions": {
+    "eyebrow": "Try before you buy",
+    "title": "Sample questions from the bank",
+    "items": [
+      {
+        "question": "The principle of 'utmost good faith' in an insurance contract means:",
+        "options": [
+          "The insurer must always settle claims quickly",
+          "Both parties must disclose all material facts honestly",
+          "The insured must pay premiums on time",
+          "The policy must be in written form"
+        ],
+        "answerIndex": 1,
+        "explanation": "Utmost good faith (uberrima fides) requires both the insurer and the insured to disclose every material fact — anything that could influence the other party's decision. Non-disclosure can make the contract voidable."
+      },
+      {
+        "question": "Under the free-look provision, a policyholder may return a life insurance policy within:",
+        "options": ["7 days of receipt", "15 days of receipt", "30 days of receipt", "60 days of receipt"],
+        "answerIndex": 1,
+        "explanation": "IRDAI regulations give new life insurance policyholders a free-look period of 15 days from policy receipt (30 days when sold via distance marketing), minus proportionate premium and medical costs if any."
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Pricing plans",
+    "title": "Simple plans, serious preparation",
+    "plans": [
+      {
+        "name": "Self-Study",
+        "price": "₹999",
+        "period": "/ 6 months",
+        "description": "For disciplined self-learners who want the full question bank and mocks.",
+        "features": ["All chapter-wise questions", "15 full-length mocks", "Digital study notes", "Performance analytics"],
+        "popular": false
+      },
+      {
+        "name": "Guided",
+        "price": "₹2,499",
+        "period": "/ 6 months",
+        "description": "The complete prep system plus live doubt-clearing — our most popular pack.",
+        "features": ["Everything in Self-Study", "Weekly live doubt sessions", "Printed handbook couriered", "Exam registration assistance", "Readiness report before booking"],
+        "popular": true
+      },
+      {
+        "name": "Corporate",
+        "price": "Custom",
+        "description": "For agencies and insurers licensing the platform for their entire distribution team.",
+        "features": ["Bulk seats and admin dashboard", "Cohort analytics for managers", "Branded certificates", "Dedicated support contact"],
+        "popular": false
+      }
+    ]
+  },
+  "results": [
+    { "value": 95, "suffix": "%", "label": "First-attempt pass rate" },
+    { "value": 10000, "suffix": "+", "label": "Questions in the bank" },
+    { "value": 35, "suffix": "+", "label": "Full-length mock papers" },
+    { "value": 6, "suffix": " mo", "label": "Access on every plan" }
+  ],
+  "faq": [
+    {
+      "question": "Are the mock tests the same as the real exam?",
+      "answer": "They match the real pattern — question count, duration, marking scheme and syllabus weighting. Our students consistently report the real exam felt easier than our mocks."
+    },
+    {
+      "question": "Do explanations cover wrong answers too?",
+      "answer": "Yes. Every question has a full explanation for the correct answer and why the common wrong options are wrong — that's where most of the learning happens."
+    },
+    {
+      "question": "Can I use the question bank on my phone?",
+      "answer": "Yes. The practice platform works in any modern mobile browser, and your progress and analytics sync across phone, tablet and laptop."
+    },
+    {
+      "question": "What happens when the IRDAI syllabus changes?",
+      "answer": "We monitor IRDAI and NISM circulars and update affected chapters within 30 days. Updates are included free for active subscribers."
+    }
+  ],
+  "cta": {
+    "title": "Start with a free mock test",
+    "subtitle": "Take a 10-question sample test and see your readiness score — no card required.",
+    "primaryCta": { "label": "Buy a plan", "href": "/enquiry" },
+    "secondaryCta": { "label": "Ask a question", "href": "/contact" }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "seo": {
+    "title": "Projects & Portfolio — Insurance Software & Training | RX Square",
+    "description": "Selected RX Square projects: policy management systems, agent portals, claims platforms, customer mobile apps and large-scale corporate training programs.",
+    "keywords": ["insurance software portfolio", "policy management case study", "agent portal project", "insurance training program"],
+    "canonical": "https://www.rxsquare.in/projects"
+  },
+  "hero": {
+    "eyebrow": "Projects",
+    "title": "Work we're proud to put our name on",
+    "subtitle": "A selection of the 50+ projects and programs delivered over five years — spanning software builds, training partnerships and exam-prep rollouts.",
+    "image": "https://images.pexels.com/photos/7693700/pexels-photo-7693700.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "imageAlt": "Project team reviewing delivery metrics and dashboards in a meeting"
+  },
+  "filters": ["All", "Software", "Training", "Exam Prep", "Mobile"],
+  "projects": [
+    {
+      "title": "Agent Commission Portal",
+      "category": "Software",
+      "client": "Meridian Life Brokers",
+      "year": "2024",
+      "description": "A self-service portal for 800+ agents with a rules-based commission engine, per-policy breakdowns, payout tracking and performance leaderboards.",
+      "tags": ["Next.js", "Node.js", "PostgreSQL"],
+      "image": "https://images.pexels.com/photos/1181271/pexels-photo-1181271.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "results": ["Commission disputes down to near zero", "Agent onboarding time cut 60%", "800+ active agents in month one"]
+    },
+    {
+      "title": "Claims Adjudication Platform",
+      "category": "Software",
+      "client": "ClaimBridge TPA",
+      "year": "2023",
+      "description": "Digital FNOL intake, checklist-driven adjudication, automated customer status updates and SLA dashboards replacing a fully paper-based process.",
+      "tags": ["React", "NestJS", "AWS"],
+      "image": "https://images.pexels.com/photos/6804594/pexels-photo-6804594.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "results": ["Average settlement time: 12 days → 4 days", "Document loss eliminated", "92% SLA compliance maintained"]
+    },
+    {
+      "title": "Customer Policy Wallet App",
+      "category": "Mobile",
+      "client": "WealthMitra",
+      "year": "2024",
+      "description": "A React Native app with a policy wallet, UPI premium payments, renewal reminders, claims intimation and a secure document vault.",
+      "tags": ["React Native", "Expo", "UPI integration"],
+      "image": "https://images.pexels.com/photos/17754375/pexels-photo-17754375.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "results": ["Helpdesk volume down 45% in six months", "4.6-star average app rating", "60k+ policy documents stored"]
+    },
+    {
+      "title": "POSP Onboarding Program",
+      "category": "Training",
+      "client": "SafeHarvest Insurance",
+      "year": "2025",
+      "description": "Quarterly POSP certification batches for 40+ new advisors, with custom product modules and per-cohort analytics for the L&D team.",
+      "tags": ["Classroom", "Product modules", "L&D analytics"],
+      "image": "https://images.pexels.com/photos/40259557/pexels-photo-40259557.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "results": ["97% batch pass rate", "120+ advisors certified", "Time-to-first-sale down 3 weeks"]
+    },
+    {
+      "title": "IC-38 Question Bank Rollout",
+      "category": "Exam Prep",
+      "client": "FinEdge Brokers",
+      "year": "2023",
+      "description": "White-labelled access to our IC-38 mock test platform for FinEdge's entire agent academy, with admin dashboards for agency managers.",
+      "tags": ["Test platform", "White-label", "Analytics"],
+      "image": "https://images.pexels.com/photos/7092579/pexels-photo-7092579.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "results": ["Pass rate up from 68% to 91%", "1,400 agents onboarded", "Manager dashboards adopted across 12 branches"]
+    },
+    {
+      "title": "Policy Management System",
+      "category": "Software",
+      "client": "NovaAssure",
+      "year": "2025",
+      "description": "End-to-end policy administration for a health insurer's group business: quotation, issuance, endorsements, renewals and IRDAI-ready regulatory reports.",
+      "tags": ["Next.js", "PostgreSQL", "Docker"],
+      "image": "https://images.pexels.com/photos/7433919/pexels-photo-7433919.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "results": ["Issuance time down from 2 days to 20 minutes", "Zero audit findings on regulatory reports", "Handles 5x seasonal renewal load"]
+    }
+  ],
+  "cta": {
+    "title": "Your project could be next",
+    "subtitle": "Whether it's a training program or a full software build, we'd love to hear what you're planning.",
+    "primaryCta": { "label": "Start a conversation", "href": "/enquiry" },
+    "secondaryCta": { "label": "See case studies", "href": "/software-development" }
+  }
+}

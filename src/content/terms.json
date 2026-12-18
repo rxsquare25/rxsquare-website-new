@@ -1,0 +1,58 @@
+{
+  "seo": {
+    "title": "Terms & Conditions | RX Square",
+    "description": "Terms and conditions for using RX Square training courses, software services, exam preparation products and this website.",
+    "keywords": ["RX Square terms", "terms of service"],
+    "canonical": "https://www.rxsquare.in/terms"
+  },
+  "hero": {
+    "eyebrow": "Legal",
+    "title": "Terms & Conditions",
+    "subtitle": "Last updated: 1 December 2026"
+  },
+  "sections": [
+    {
+      "heading": "1. About these terms",
+      "paragraphs": [
+        "These terms govern your use of the RX Square website and the services we offer: insurance training programs, custom software development and exam preparation products. By enrolling in a course, purchasing a product or engaging us for services, you agree to these terms.",
+        "RX Square operates from Baner, Pune, Maharashtra, India. References to 'we', 'us' and 'our' mean RX Square."
+      ]
+    },
+    {
+      "heading": "2. Training services",
+      "paragraphs": [
+        "Course fees cover training sessions, study material and support described on the course page at the time of enrolment. Batches may be rescheduled when minimum enrolment is not met; in that case you may move to the next batch or request a full refund.",
+        "Cancellations by students are accepted up to 7 days before a batch starts for a full refund, minus payment-gateway charges where applicable. After a batch begins, fees are non-refundable but may be transferred once to a future batch within 60 days.",
+        "Training completion certificates confirm participation; licensing outcomes depend on the relevant examining body (NISM/IRDAI) and its rules, which are outside our control."
+      ]
+    },
+    {
+      "heading": "3. Software development services",
+      "paragraphs": [
+        "Software engagements are governed by the individual statement of work signed for each project, which takes precedence over these general terms where they differ. Unless the SOW states otherwise, you own the final deliverable code upon full payment, and we retain rights to reusable internal frameworks and know-how.",
+        "We warrant deliverables against material defects for 12 months from go-live. The warranty covers bug fixes, not new features, changes in third-party services or changes to regulatory requirements occurring after delivery."
+      ]
+    },
+    {
+      "heading": "4. Exam preparation products",
+      "paragraphs": [
+        "Purchases of test series, question banks and digital study material grant you a personal, non-transferable licence for the stated access period. Sharing account credentials or redistributing content, in whole or in part, is a violation of these terms and may result in account suspension without refund.",
+        "Digital products can be evaluated through free sample tests before purchase and are therefore non-refundable once full access begins, except where required by law."
+      ]
+    },
+    {
+      "heading": "5. Website content and liability",
+      "paragraphs": [
+        "Website content, including blog articles, is provided for general information and does not constitute legal, investment or regulatory advice. Exam patterns, syllabus and regulatory summaries are maintained carefully but may lag official notifications; always verify against official IRDAI/NISM sources.",
+        "To the maximum extent permitted by law, our aggregate liability for any claim relating to the website or products is limited to the amount you paid us for the relevant service in the preceding twelve months."
+      ]
+    },
+    {
+      "heading": "6. Governing law",
+      "paragraphs": [
+        "These terms are governed by the laws of India. Courts at Pune, Maharashtra shall have exclusive jurisdiction over any dispute arising from these terms or our services.",
+        "Questions about these terms can be sent to hello@rxsquare.in."
+      ]
+    }
+  ]
+}

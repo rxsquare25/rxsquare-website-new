@@ -1,0 +1,225 @@
+{
+  "seo": {
+    "title": "Blog — Insurance Insights & Technology Notes | RX Square",
+    "description": "Practical articles on insurance careers, IRDAI exams, underwriting, insurtech and building insurance software — from the RX Square team.",
+    "keywords": ["insurance blog", "IC-38 exam tips", "insurtech articles", "insurance career guidance"],
+    "canonical": "https://www.rxsquare.in/blog"
+  },
+  "hero": {
+    "eyebrow": "Blog",
+    "title": "Insurance and technology, explained simply",
+    "subtitle": "Field-tested advice for agents, operations teams and businesses building insurance products."
+  },
+  "posts": [
+    {
+      "slug": "ic38-exam-strategy-first-attempt",
+      "title": "How to Pass IC-38 on Your First Attempt: A 3-Week Study Plan",
+      "excerpt": "The IC-38 exam rewards pattern recognition over memorisation. Here's the exact three-week plan our 95%-pass-rate batches follow, week by week.",
+      "category": "Exam Prep",
+      "date": "2026-11-14",
+      "author": "Sunita Kulkarni",
+      "readTime": "7 min read",
+      "image": "https://images.pexels.com/photos/7092523/pexels-photo-7092523.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "tags": ["IC-38", "study plan", "IRDAI"],
+      "body": [
+        {
+          "paragraphs": [
+            "Most IC-38 failures aren't caused by difficulty — the exam only needs 40% — but by preparation style. Candidates read the handbook cover to cover, hope for the best, and walk into questions about product nuances and regulatory specifics they've never practised.",
+            "The students in our batches follow a different structure: three weeks, each with a distinct job. Here it is, week by week, exactly as we teach it."
+          ]
+        },
+        {
+          "heading": "Week 1: Understand the landscape",
+          "paragraphs": [
+            "Don't touch product chapters yet. Start with the foundations: how the Indian insurance market is structured, what IRDAI actually regulates, and the core principles — insurable interest, indemnity, subrogation, contribution and utmost good faith. These principles power at least ten questions in every paper and they never change.",
+            "End the week by taking your first full-length mock, even though you'll score poorly. The goal isn't the score; it's learning the question style and building a personal list of weak chapters."
+          ]
+        },
+        {
+          "heading": "Week 2: Product chapters, actively",
+          "paragraphs": [
+            "Now work through life, health and general insurance products — but read with a comparison table open. Term vs endowment vs ULIP. Indemnity vs fixed-benefit health. First vs third-party motor. The exam loves asking you to pick the correct statement between two similar products, and comparison is how you win those.",
+            "Take chapter-wise tests daily and a second full-length mock at the end of the week. You should cross 50% now."
+          ]
+        },
+        {
+          "heading": "Week 3: Mocks, review and the paperwork",
+          "paragraphs": [
+            "Three full-length mocks this week, spaced out, with a full review after each — every wrong answer gets its explanation read, not just noted. Most students gain their easiest 10% here.",
+            "Finally, sort the practical side: your exam registration, ID documents and slot booking. We handle this for our students, but if you're self-preparing, do it early — a scheduling scramble in the last week ruins more attempts than a hard chapter ever did.",
+            "Follow this plan honestly and 40% is a low bar. Our students average 72%."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "choosing-policy-management-software",
+      "title": "Choosing Policy Management Software: 7 Questions Most Buyers Forget",
+      "excerpt": "Policy admin systems are long relationships. Before you sign, ask these seven questions — the ones we wish every client asked us upfront.",
+      "category": "Software",
+      "date": "2026-10-02",
+      "author": "Vikram Rao",
+      "readTime": "6 min read",
+      "image": "https://images.pexels.com/photos/48606/pexels-photo-48606.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "tags": ["insurtech", "policy management", "buyers guide"],
+      "body": [
+        {
+          "paragraphs": [
+            "We've built policy management systems for insurers, brokers and aggregators, and we've inherited systems built by others. The difference between a smooth decade and a painful one rarely shows up in the demo. It shows up in these seven questions."
+          ]
+        },
+        {
+          "heading": "1. Who owns the code and the data?",
+          "paragraphs": [
+            "If the vendor hosts everything and the contract is silent on exit, you're renting your own operations history. Insist on contractual code ownership (or a genuine escrow), a documented data export in open formats, and a defined exit process. We build on your cloud account precisely so this question never becomes a problem."
+          ]
+        },
+        {
+          "heading": "2. How are product changes deployed?",
+          "paragraphs": [
+            "Insurance products change constantly — new riders, revised waiting periods, updated commission grids. Ask who makes those changes: your team through configuration, or the vendor through a paid change request. Configuration-first systems cost more upfront and far less within eighteen months."
+          ]
+        },
+        {
+          "heading": "3–7. The operational questions",
+          "paragraphs": [
+            "Then cover the unglamorous ground: How are regulatory reports produced — built-in or exported and rebuilt in Excel? What's the audit trail granularity on a cancelled policy? What are the actual SLA response times, not just '24×7 support'? What does year-two maintenance cost, as a signed number? And can you speak to a customer who has used the system for over two years?",
+            "A vendor who answers these crisply — with documents, not assurances — is the one you can build a decade on. If you're evaluating options and want a second opinion on a proposal, we're happy to review it with no strings attached."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "posp-vs-agent-difference",
+      "title": "POSP vs Full Insurance Agent: Which Path Fits You?",
+      "excerpt": "Both let you sell insurance and earn commissions. The differences are in scope, training time and where each path leads. A practical comparison.",
+      "category": "Career",
+      "date": "2026-09-18",
+      "author": "Sunita Kulkarni",
+      "readTime": "5 min read",
+      "image": "https://images.pexels.com/photos/7734651/pexels-photo-7734651.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "tags": ["POSP", "career", "licensing"],
+      "body": [
+        {
+          "paragraphs": [
+            "Every week someone asks us: should I start as a POSP or go straight for the full agent licence? Both are legitimate entries into insurance distribution — but they suit very different people and goals."
+          ]
+        },
+        {
+          "heading": "The quick comparison",
+          "paragraphs": [
+            "A Point of Sales Person (POSP) completes about 15 hours of training and a NISM certification exam, then can sell a defined basket of simple products: motor, travel, personal accident and simple health covers. It's fast — many of our POSP students are certified within a week and selling within a month.",
+            "A full licensed agent completes the 40-hour IC-38 program and the pre-recruitment exam, unlocking the complete product range: term plans, endowments, ULIPs, annuities and complex health products, with correspondingly higher commission potential per policy."
+          ]
+        },
+        {
+          "heading": "How to choose",
+          "paragraphs": [
+            "Choose POSP if you want to test the waters: you're a bank or DSA employee adding a product line, a field executive who wants a quick certification, or you simply want to earn while deciding whether insurance is your career.",
+            "Choose the full agent route if insurance is the career. The product range, client relationships and renewal income of a full agent compound over years in a way the POSP basket can't.",
+            "And the good news: they're not exclusive. Many full agents today started as POSPs — their POSP training counts toward their insurance fundamentals, and their first clients often came from motor renewals. Start where you are; the path upgrades with you."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "claims-fraud-red-flags",
+      "title": "8 Claims Fraud Red Flags Every Operations Team Should Know",
+      "excerpt": "Insurance fraud costs Indian insurers thousands of crores yearly. These eight patterns, drawn from real claims files, catch most of it early.",
+      "category": "Operations",
+      "date": "2026-08-05",
+      "author": "Prakash Nair",
+      "readTime": "8 min read",
+      "image": "https://images.pexels.com/photos/10341357/pexels-photo-10341357.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "tags": ["claims", "fraud", "underwriting"],
+      "body": [
+        {
+          "paragraphs": [
+            "In our Claims & Underwriting Masterclass, we work through dozens of real claims files — settled, investigated and repudiated. Across all of them, the same fraud patterns recur. Here are the eight we teach every operations team to catch early."
+          ]
+        },
+        {
+          "heading": "The early-life and documentation flags",
+          "paragraphs": [
+            "First: claims in the early policy period. A health policy claiming for a planned surgery in month two, or a motor policy where the accident precedes issuance by hours — temporal proximity between issuance and claim is the single strongest fraud indicator.",
+            "Second: document inconsistency. Hospital dates that don't match the discharge summary, vehicle damage inconsistent with the reported accident mechanics, or prescriptions from facilities the insured has no connection to.",
+            "Third: round-figure treatment costs with neatly sequential receipts — genuine medical billing is messy; fabricated billing is tidy."
+          ]
+        },
+        {
+          "heading": "The behavioural flags",
+          "paragraphs": [
+            "Fourth: urgency and pressure. Repeated calls demanding immediate settlement, threats of social media complaints before documentation is complete.",
+            "Fifth: a claimant with a pattern — the same insured appearing across multiple policies, insurers or TPAs with similar losses. Syndicated fraud is exactly this, repeated.",
+            "Sixth: non-disclosure discovered at claim stage — a diabetes diagnosis predating the health policy, or a modified vehicle in a motor claim.",
+            "Seventh: witnesses and repairers who cluster — the same garage, the same doctor, the same police station across unrelated claims.",
+            "Eighth: the claim that's technically perfect. In real files, something is always slightly messy. A claim where every document aligns flawlessly on first submission deserves a second look, not a fast pass.",
+            "No single flag proves fraud — each one justifies a closer look, and a documented referral to your investigation unit. The goal isn't to reject claims; it's to pay genuine ones fast and scrutinise the rest properly."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agent-portal-must-have-features",
+      "title": "Agent Portals That Agents Actually Use: 6 Must-Have Features",
+      "excerpt": "Most agent portals fail at adoption, not features. These six capabilities separate portals agents log into daily from ones they abandon.",
+      "category": "Software",
+      "date": "2026-06-21",
+      "author": "Vikram Rao",
+      "readTime": "6 min read",
+      "image": "https://images.pexels.com/photos/4050451/pexels-photo-4050451.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "tags": ["agent portal", "insurtech", "UX"],
+      "body": [
+        {
+          "paragraphs": [
+            "We audited our own agent portal projects and asked agents one question: what makes you open the portal every day versus only when head office forces you? The answers reshaped how we build. Six features came up again and again."
+          ]
+        },
+        {
+          "heading": "The six that matter",
+          "paragraphs": [
+            "1. Live commission visibility. Not a monthly PDF — a per-policy breakdown that updates as business is booked. Commission disputes were the top complaint in every legacy system we replaced.",
+            "2. A lead pipeline that works on a phone. Agents are in the field; if capturing a follow-up takes more than three taps, it won't happen. Mobile-first lead entry with WhatsApp integration drives more daily logins than any dashboard.",
+            "3. Renewal alerts with client context. Agents earn on renewals; a portal that surfaces which clients are due, with last-contact notes, becomes a money-making tool rather than a reporting obligation.",
+            "4. Instant policy status. Where is my submitted proposal? Bounced for KYC? Approved? Every status query deflected here is a phone call your operations team doesn't take.",
+            "5. Training and product material in the same place. The portal where agents check commissions is where they'll watch a two-minute product video — keeping both together roughly doubles engagement with training content.",
+            "6. A leaderboard agents believe. Leaderboards drive competition only when agents trust the numbers. Live data, clear rules, no manual adjustments.",
+            "Notice what's absent: none of these are exotic technology. They're focused on the agent's daily money and time. Build for that, and adoption takes care of itself."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "irdai-regulatory-updates-2026",
+      "title": "IRDAI Regulatory Updates in 2026: What Agents and Insurers Should Know",
+      "excerpt": "From use-and-file pathways to simplified health product norms, 2026 brought meaningful changes. A plain-language summary of what matters operationally.",
+      "category": "Regulatory",
+      "date": "2026-05-09",
+      "author": "Prakash Nair",
+      "readTime": "9 min read",
+      "image": "https://images.pexels.com/photos/7735626/pexels-photo-7735626.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "tags": ["IRDAI", "compliance", "regulation"],
+      "body": [
+        {
+          "paragraphs": [
+            "Regulator news rarely reaches field teams in usable form — circulars are dense, summaries are either too legal or too thin. This is our operational read of the 2026 changes that actually affect how agents sell and how insurers run."
+          ]
+        },
+        {
+          "heading": "What changed for distribution",
+          "paragraphs": [
+            "The most practical shift this year was continued simplification of product filing pathways, widening the range of products insurers can launch on an use-and-file basis with post-facto reporting. For agents, this means faster access to new products — and a stronger need to read product briefs carefully, since competitor products now iterate quickly.",
+            "POSP scope discussions continued through the year, with the regulator signalling gradual widening of the allowable product basket. We expect additional simple-health and motor add-on products to enter the POSP basket; our POSP syllabus updates track these proposals as they're notified."
+          ]
+        },
+        {
+          "heading": "What changed for operations and claims",
+          "paragraphs": [
+            "On the health side, tightened timelines around claim decisions and grievance acknowledgements put further pressure on operations teams — which is exactly why we see TPA and insurer clients digitising claims files faster. The regulator's push for standardized eligibility and exclusion definitions in health products also reduced ambiguity in adjudication, which is good news for both customers and claims teams.",
+            "Our advice for every team: don't wait for annual compliance refreshers. Assign one person per operations unit to review IRDAI circulars weekly — fifteen minutes — and keep a simple log of what changed and what it touches. The teams that do this are never surprised by audits. And as always, this article is an operational summary, not legal advice; for regulatory interpretation, consult your compliance officer."
+          ]
+        }
+      ]
+    }
+  ]
+}

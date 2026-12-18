@@ -1,0 +1,112 @@
+{
+  "seo": {
+    "title": "Insurance Software Development — Policy Systems, CRM, Portals | RX Square",
+    "description": "Custom insurance software: policy management systems, agent portals, CRM, claims automation and mobile apps. Fixed-price and dedicated-team pricing models.",
+    "keywords": ["insurance software development", "policy management system", "agent portal development", "insurance CRM", "fintech app development"],
+    "canonical": "https://www.rxsquare.in/software-development"
+  },
+  "hero": {
+    "eyebrow": "Software Development",
+    "title": "Insurance software, built by people who get insurance",
+    "subtitle": "Policy admin, distribution, claims and CRM systems that speak your language — commissions, riders, renewal cycles and all.",
+    "image": "https://images.pexels.com/photos/6804068/pexels-photo-6804068.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "imageAlt": "RX Square engineering team building insurance software together"
+  },
+  "offerings": {
+    "eyebrow": "What we build",
+    "title": "Products for every layer of the insurance stack",
+    "subtitle": "Deploy on cloud or on-premise, integrate with your existing systems, and own your code completely.",
+    "items": [
+      { "icon": "FileText", "title": "Policy Management Systems", "description": "Quotation, issuance, endorsement, renewal and cancellation workflows with full audit trails and IRDAI-ready reporting." },
+      { "icon": "Users", "title": "Agent & Advisor Portals", "description": "Onboarding, KYC, licensing status, commission statements, lead pipelines and performance leaderboards." },
+      { "icon": "MessageSquare", "title": "CRM & Lead Management", "description": "Multi-channel lead capture with automated follow-ups, WhatsApp and email journeys, and needs-based product recommendations." },
+      { "icon": "ClipboardCheck", "title": "Claims Management", "description": "FNOL intake, document collection, assessor scheduling, adjudication and customer status portals with SLA tracking." },
+      { "icon": "Smartphone", "title": "Customer Mobile Apps", "description": "Policy wallet, premium payments, claims intimation, document vaults and renewal reminders for iOS and Android." },
+      { "icon": "BarChart3", "title": "Analytics Dashboards", "description": "Persistency, lapse, claims ratio and agent productivity dashboards refreshed in near real-time." }
+    ]
+  },
+  "techStack": {
+    "eyebrow": "Tech stack",
+    "title": "Modern, proven and yours to keep",
+    "groups": [
+      { "title": "Frontend", "items": ["React", "Next.js", "TypeScript", "Tailwind CSS"] },
+      { "title": "Backend", "items": ["Node.js", "NestJS", "PostgreSQL", "REST & GraphQL APIs"] },
+      { "title": "Mobile", "items": ["React Native", "Expo", "App Store & Play Store publishing"] },
+      { "title": "Cloud & Ops", "items": ["AWS", "Azure", "Docker", "CI/CD pipelines"] }
+    ]
+  },
+  "process": {
+    "eyebrow": "Delivery process",
+    "title": "From workshop to working software",
+    "steps": [
+      { "step": "01", "title": "Discovery workshop", "description": "Two days with your operations and sales leads to map workflows, integrations and compliance needs." },
+      { "step": "02", "title": "Prototype & scope", "description": "A clickable prototype and fixed-scope document in week two — see it before you commit." },
+      { "step": "03", "title": "Agile sprints", "description": "Two-week sprints with live demos, a staging environment from week three, and weekly progress reports." },
+      { "step": "04", "title": "Launch & support", "description": "UAT, training for your team, go-live — then 12 months of free maintenance and optional annual contracts." }
+    ]
+  },
+  "caseStudies": {
+    "eyebrow": "Case studies",
+    "title": "Proof in production",
+    "items": [
+      {
+        "client": "Meridian Life Brokers",
+        "title": "Agent portal with live commission engine",
+        "challenge": "Commission disputes consumed two finance staff full-time, and agents waited weeks for statements.",
+        "solution": "A self-service portal with a rules-based commission engine, per-policy breakdowns and instant payout visibility.",
+        "result": "Disputes fell to near zero and agent onboarding time dropped 60%.",
+        "image": "https://images.pexels.com/photos/1181271/pexels-photo-1181271.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+      },
+      {
+        "client": "ClaimBridge TPA",
+        "title": "Claims adjudication platform",
+        "challenge": "Paper-based claim files caused 12-day average settlement times and frequent document loss.",
+        "solution": "Digital FNOL, checklist-driven adjudication, automated customer status updates and SLA dashboards.",
+        "result": "Average settlement time cut to 4 days; document loss eliminated.",
+        "image": "https://images.pexels.com/photos/6804594/pexels-photo-6804594.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+      },
+      {
+        "client": "WealthMitra",
+        "title": "Customer policy wallet app",
+        "challenge": "Customers called the helpdesk for basic tasks: due dates, documents and payment status.",
+        "solution": "A React Native app with policy wallet, UPI premium payments, renewal reminders and a document vault.",
+        "result": "Helpdesk volume dropped 45% in six months; app rating 4.6 stars.",
+        "image": "https://images.pexels.com/photos/3361483/pexels-photo-3361483.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Pricing models",
+    "title": "Three ways to work with us",
+    "subtitle": "Every model includes the discovery workshop, staging environments and 12 months of post-launch maintenance.",
+    "plans": [
+      {
+        "name": "Fixed Price",
+        "price": "From ₹4.5L",
+        "description": "Best for well-defined products like an MVP portal or mobile app with a settled scope.",
+        "features": ["Locked scope and timeline", "Milestone-based payments", "Weekly sprint demos", "12 months free maintenance"],
+        "popular": false
+      },
+      {
+        "name": "Dedicated Team",
+        "price": "₹2.2L / month",
+        "description": "A cross-functional squad — engineer(s), designer, QA, part-time PM — that works as an extension of your team.",
+        "features": ["Flexible backlog and priorities", "Direct access to every team member", "Monthly reporting and reviews", "Scale up or down monthly"],
+        "popular": true
+      },
+      {
+        "name": "Build–Operate–Support",
+        "price": "Custom",
+        "description": "We build, run and continuously improve your system under an annual SLA with quarterly enhancement credits.",
+        "features": ["99.9% uptime SLA", "Quarterly enhancement credits", "24×7 incident response", "Annual roadmap planning"],
+        "popular": false
+      }
+    ]
+  },
+  "cta": {
+    "title": "Have a system in mind?",
+    "subtitle": "Share your requirements and get a scoped proposal with timeline and pricing within one week.",
+    "primaryCta": { "label": "Get a software quote", "href": "/enquiry" },
+    "secondaryCta": { "label": "See our projects", "href": "/projects" }
+  }
+}

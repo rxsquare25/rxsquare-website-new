@@ -1,0 +1,49 @@
+{
+  "seo": {
+    "title": "Privacy Policy | RX Square",
+    "description": "How RX Square collects, uses and protects your personal information across our training, software and exam preparation services.",
+    "keywords": ["RX Square privacy policy", "data protection"],
+    "canonical": "https://www.rxsquare.in/privacy-policy"
+  },
+  "hero": {
+    "eyebrow": "Legal",
+    "title": "Privacy Policy",
+    "subtitle": "Last updated: 1 December 2026"
+  },
+  "sections": [
+    {
+      "heading": "1. Information we collect",
+      "paragraphs": [
+        "When you enquire about training, request a quote, apply for a job or subscribe to our newsletter, we collect the details you provide: your name, email address, phone number, company name and any message or resume content you share with us.",
+        "When you use our practice platform, we collect learning data such as test attempts, scores and progress analytics, which we use to show you your own performance.",
+        "Our website may use standard, privacy-respecting analytics to understand aggregate usage patterns. We do not use advertising trackers or sell browsing data."
+      ]
+    },
+    {
+      "heading": "2. How we use your information",
+      "paragraphs": [
+        "We use your information to respond to enquiries, deliver courses and services you have purchased, process exam registrations on your behalf, share batch schedules and important updates, and — if you subscribe — send our monthly newsletter.",
+        "We do not sell, rent or trade your personal information to third parties. We share it only with service providers who help us operate (for example, email delivery), under confidentiality obligations, and only to the extent necessary."
+      ]
+    },
+    {
+      "heading": "3. Data retention and security",
+      "paragraphs": [
+        "We keep enquiry and customer records only as long as needed to provide services and meet legal or accounting requirements, after which they are deleted or anonymised.",
+        "We apply reasonable technical and organisational measures to protect personal data, including access controls and encrypted connections. No method of transmission over the internet is completely secure, and we cannot guarantee absolute security."
+      ]
+    },
+    {
+      "heading": "4. Your rights",
+      "paragraphs": [
+        "You may request access to, correction of, or deletion of your personal data at any time by writing to hello@rxsquare.in. You may also unsubscribe from marketing emails using the link in every email. We will respond to verified requests within 30 days."
+      ]
+    },
+    {
+      "heading": "5. Contact",
+      "paragraphs": [
+        "For any privacy question or complaint, contact our grievance officer at hello@rxsquare.in or call +91 98765 43210 during working hours (Mon–Sat, 9:30 AM – 6:30 PM IST)."
+      ]
+    }
+  ]
+}

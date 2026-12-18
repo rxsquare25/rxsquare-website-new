@@ -1,0 +1,33 @@
+{
+  "seo": {
+    "title": "Get a Quote — Tell Us What You Need | RX Square",
+    "description": "Request a quote from RX Square in three quick steps: pick a service, describe your requirements, and share your timeline. We reply within one business day.",
+    "keywords": ["insurance training quote", "software development quote", "RX Square enquiry"],
+    "canonical": "https://www.rxsquare.in/enquiry"
+  },
+  "hero": {
+    "eyebrow": "Get a Quote",
+    "title": "Three steps to your quote",
+    "subtitle": "Takes about two minutes. We review every enquiry personally and reply with a recommendation, timeline and pricing within one business day."
+  },
+  "steps": ["Service", "Requirements", "Contact"],
+  "serviceOptions": [
+    { "value": "insurance-training", "label": "Insurance Training", "hint": "IC-38, POSP, corporate batches, claims & underwriting" },
+    { "value": "software-development", "label": "Software Development", "hint": "Policy systems, portals, CRM, mobile apps" },
+    { "value": "exam-preparation", "label": "Exam Preparation", "hint": "Mock tests, question bank, study material" },
+    { "value": "not-sure", "label": "I'm not sure yet", "hint": "We'll recommend the right starting point" }
+  ],
+  "budgetOptions": ["Under ₹50,000", "₹50,000 – ₹2,00,000", "₹2,00,000 – ₹5,00,000", "₹5,00,000+", "Not decided yet"],
+  "timelineOptions": ["ASAP (within a month)", "1–3 months", "3–6 months", "Just exploring"],
+  "successTitle": "Enquiry received!",
+  "successText": "Thank you! Our team is reviewing your requirements and will reply within one business day.",
+  "sidePanel": {
+    "title": "What happens next",
+    "items": [
+      "We review your requirements personally — no auto-replies.",
+      "Within 1 business day you get a call or email with questions or a proposal.",
+      "If it's a fit, you get scoped pricing with timeline and milestones.",
+      "No pressure, no spam. Your details stay with us."
+    ]
+  }
+}

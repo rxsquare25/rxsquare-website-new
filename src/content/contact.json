@@ -1,0 +1,47 @@
+{
+  "seo": {
+    "title": "Contact RX Square — Talk to Our Team",
+    "description": "Reach RX Square for insurance training, software development or exam preparation. Call, WhatsApp, email or visit our Pune office. We reply within one business day.",
+    "keywords": ["contact RX Square", "insurance training enquiry", "software development contact", "Pune IT company"],
+    "canonical": "https://www.rxsquare.in/contact"
+  },
+  "hero": {
+    "eyebrow": "Contact",
+    "title": "Let's talk about what you need",
+    "subtitle": "A course seat, a software quote or a question about exams — send a message and we'll get back within one business day.",
+    "image": "https://images.pexels.com/photos/7964413/pexels-photo-7964413.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "imageAlt": "Professionals meeting in a modern conference room"
+  },
+  "channels": [
+    { "icon": "Phone", "title": "Call us", "value": "+91 98765 43210", "href": "tel:+919876543210", "note": "Mon–Sat, 9:30 AM – 6:30 PM" },
+    { "icon": "Mail", "title": "Email", "value": "hello@rxsquare.in", "href": "mailto:hello@rxsquare.in", "note": "Replies within one business day" },
+    { "icon": "MapPin", "title": "Visit us", "value": "Baner Road, Pune 411045", "href": "https://maps.google.com/?q=Baner+Road+Pune", "note": "4th Floor, Ashoka Arcade" }
+  ],
+  "form": {
+    "title": "Send us a message",
+    "subtitle": "Fields marked with * are required. Your details stay with us — see our privacy policy.",
+    "subjects": [
+      "Insurance training enquiry",
+      "Software development enquiry",
+      "Exam preparation question",
+      "Corporate batch / partnership",
+      "Other"
+    ],
+    "successTitle": "Message sent!",
+    "successText": "Thanks for reaching out. Our team will reply within one business day."
+  },
+  "faqPreview": [
+    {
+      "question": "Where exactly is the office?",
+      "answer": "4th Floor, Ashoka Arcade, Baner Road, Pune 411045 — five minutes from the Baner–Aundh junction, with parking in the building basement."
+    },
+    {
+      "question": "Can I walk in without an appointment?",
+      "answer": "Yes, during working hours. For course counselling we recommend booking a slot so the right advisor is free for you."
+    },
+    {
+      "question": "Do you work with clients outside Pune?",
+      "answer": "Absolutely. Software clients span India and software delivery is fully remote-friendly. Corporate training is delivered on-site across India or on our live platform."
+    }
+  ]
+}
