@@ -1,0 +1,75 @@
+import {
+  Award,
+  BarChart3,
+  BookOpen,
+  BookOpenCheck,
+  Briefcase,
+  CalendarDays,
+  ClipboardCheck,
+  Clock,
+  Code2,
+  Database,
+  FileText,
+  GitBranch,
+  GraduationCap,
+  Handshake,
+  HeartHandshake,
+  IndianRupee,
+  Lightbulb,
+  LineChart,
+  Mail,
+  MapPin,
+  MessageSquare,
+  Phone,
+  RefreshCw,
+  ShieldCheck,
+  Smartphone,
+  Target,
+  Timer,
+  TrendingUp,
+  Users,
+  type LucideIcon,
+} from "lucide-react";
+
+const ICON_MAP: Record<string, LucideIcon> = {
+  Award,
+  BarChart3,
+  BookOpen,
+  BookOpenCheck,
+  Briefcase,
+  CalendarDays,
+  ClipboardCheck,
+  Clock,
+  Code2,
+  Database,
+  FileText,
+  GitBranch,
+  GraduationCap,
+  Handshake,
+  HeartHandshake,
+  IndianRupee,
+  Lightbulb,
+  LineChart,
+  Mail,
+  MapPin,
+  MessageSquare,
+  Phone,
+  RefreshCw,
+  ShieldCheck,
+  Smartphone,
+  Target,
+  Timer,
+  TrendingUp,
+  Users,
+};
+
+export function DynamicIcon({
+  name,
+  className = "h-5 w-5",
+}: {
+  name: string;
+  className?: string;
+}) {
+  const Icon = ICON_MAP[name] ?? ShieldCheck;
+  return <Icon className={className} aria-hidden="true" />;
+}

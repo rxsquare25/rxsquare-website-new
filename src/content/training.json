@@ -9,7 +9,7 @@
     "eyebrow": "Insurance Training",
     "title": "Get licensed, certified and field-ready",
     "subtitle": "Practical insurance training built around the exams that matter — taught by industry veterans, with batch dates every month.",
-    "image": "https://images.pexels.com/photos/40259557/pexels-photo-40259557.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image": "/images/training-classroom.jpg",
     "imageAlt": "Students participating in an interactive insurance training lecture"
   },
   "intro": {
@@ -26,7 +26,7 @@
       "mode": "Classroom / Live Online / Self-paced",
       "level": "Beginner",
       "price": "₹4,999",
-      "image": "https://images.pexels.com/photos/7092523/pexels-photo-7092523.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "image": "/images/exam-preparation.jpg",
       "syllabus": [
         "Indian insurance market: history, regulators and IRDAI's role",
         "Principles of insurance: utmost good faith, insurable interest, indemnity",
@@ -43,7 +43,7 @@
         "Weekend and evening batches for working professionals",
         "Certificate of completion + lifetime alumni group access"
       ],
-      "batchDates": ["Every 1st Monday (online)", "Every 3rd Saturday (classroom, Pune)"],
+      "batchDates": ["Every 1st Monday (online)", "Every 3rd Saturday (classroom, Chennai)"],
       "outcomes": [
         "Pass the IC-38 exam on your first attempt",
         "Understand every product you'll sell and its suitability",
@@ -59,7 +59,7 @@
       "mode": "Classroom / Live Online",
       "level": "Beginner",
       "price": "₹2,499",
-      "image": "https://images.pexels.com/photos/6683580/pexels-photo-6683580.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "image": "/images/training-classroom.jpg",
       "syllabus": [
         "POSP scope: which products you can and cannot sell",
         "Motor insurance essentials: third party, own damage, add-ons",
@@ -74,7 +74,7 @@
         "Practice portal with unlimited chapter tests",
         "Onboarding kit: sales scripts and product one-pagers"
       ],
-      "batchDates": ["Every 2nd Monday (online)", "Every 4th Monday (classroom, Pune)"],
+      "batchDates": ["Every 2nd Monday (online)", "Every 4th Monday (classroom, Chennai)"],
       "outcomes": [
         "Clear the POSP certification exam confidently",
         "Start selling motor, travel and simple health products legally",
@@ -90,7 +90,7 @@
       "mode": "Live Online / Corporate in-house",
       "level": "Intermediate",
       "price": "₹8,999",
-      "image": "https://images.pexels.com/photos/10341357/pexels-photo-10341357.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "image": "/images/corporate-meeting.jpg",
       "syllabus": [
         "Underwriting fundamentals: risk selection and rating factors",
         "Medical underwriting: reports, tests and non-disclosure detection",
@@ -121,7 +121,7 @@
       "mode": "On-site / Live Online / Recorded",
       "level": "All levels",
       "price": "Custom quote",
-      "image": "https://images.pexels.com/photos/8441863/pexels-photo-8441863.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "image": "/images/hero-rx-square.jpg",
       "syllabus": [
         "Needs analysis and custom syllabus design for your products",
         "New-joiner onboarding: products, processes and systems",

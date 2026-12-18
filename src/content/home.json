@@ -12,7 +12,7 @@
     "subtitle": "RX Square is your single partner for insurance training, custom software and exam preparation — trusted by 1000+ students and 50+ businesses across India.",
     "primaryCta": { "label": "Get a Quote", "href": "/enquiry" },
     "secondaryCta": { "label": "Explore Training", "href": "/training" },
-    "image": "https://images.pexels.com/photos/7108454/pexels-photo-7108454.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image": "/images/hero-rx-square.jpg",
     "imageAlt": "Insurance professionals collaborating in a modern training session"
   },
   "stats": [
@@ -99,7 +99,7 @@
       {
         "quote": "I failed IC-38 twice before joining RX Square. Their mock tests were harder than the real exam — when I finally sat for it, I finished 25 minutes early and passed with 82%.",
         "name": "Priya Deshmukh",
-        "role": "Insurance Advisor, Pune"
+        "role": "Insurance Advisor, Chennai"
       },
       {
         "quote": "RX Square built our agent portal in 10 weeks. Commission disputes dropped to zero because everyone can see the calculation live. Genuinely impressed with their insurance domain knowledge.",

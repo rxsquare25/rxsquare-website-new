@@ -2,20 +2,20 @@
   "seo": {
     "title": "About RX Square — Train. Build. Succeed.",
     "description": "RX Square's story: five years of insurance training, custom software development and exam preparation. Our mission, values, team and milestones.",
-    "keywords": ["about RX Square", "insurance training company Pune", "insurtech team"],
+    "keywords": ["about RX Square", "insurance training company Chennai", "insurtech team"],
     "canonical": "https://www.rxsquare.in/about"
   },
   "hero": {
     "eyebrow": "About us",
     "title": "Five years at the intersection of insurance and technology",
     "subtitle": "RX Square started with a simple observation: insurance professionals needed better training, and insurance businesses needed better software — and almost nobody did both.",
-    "image": "https://images.pexels.com/photos/20752572/pexels-photo-20752572.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image": "/images/corporate-meeting.jpg",
     "imageAlt": "The RX Square team in a strategy discussion"
   },
   "story": {
     "title": "Our story",
     "paragraphs": [
-      "RX Square was founded in Pune in 2021 by a team that had spent years inside insurance companies — training agency forces, running operations and wrestling with software that never quite fit the domain. The founding insight was simple: the people who teach insurance should also understand the systems insurance runs on.",
+      "RX Square was founded in Chennai in 2021 by a team that had spent years inside insurance companies — training agency forces, running operations and wrestling with software that never quite fit the domain. The founding insight was simple: the people who teach insurance should also understand the systems insurance runs on.",
       "We began with IC-38 weekend batches in a rented classroom. Word spread — our first-attempt pass rates were unusually high because we taught understanding, not memorisation. Within two years, insurers and brokers were asking us to train their entire distribution teams.",
       "The software side began the way most good software does: a client complained. Their commission disputes ate two finance staff full-time, and no off-the-shelf portal understood how insurance commissions actually work. We built one. It worked, disputes vanished, and a second practice was born.",
       "Today, RX Square runs three specialised teams under one roof — training, software and exam preparation — serving 1000+ students and 50+ business clients. The name means what it has always meant to us: getting insurance right, from every square of the grid."
@@ -35,11 +35,11 @@
     "eyebrow": "Our journey",
     "title": "Five years, five milestones",
     "items": [
-      { "year": "2021", "title": "Founded in Pune", "text": "RX Square opens with weekend IC-38 batches — 14 students in the first cohort, 13 pass on their first attempt." },
+      { "year": "2021", "title": "Founded in Chennai", "text": "RX Square opens with weekend IC-38 batches — 14 students in the first cohort, 13 pass on their first attempt." },
       { "year": "2022", "title": "100th student & first corporate client", "text": "Our exam-focused method attracts SafeHarvest Insurance, our first corporate batch partner with 40+ advisors per cohort." },
       { "year": "2023", "title": "Software practice launches", "text": "The commission portal built for Meridian Life Brokers becomes our first software contract — the engineering team is formed." },
       { "year": "2024", "title": "Question bank goes national", "text": "Our exam-prep platform crosses 10,000 questions and 5,000 users, with white-label rollouts for partner academies." },
-      { "year": "2025", "title": "50 projects & a bigger home", "text": "We deliver our 50th project, move into our Baner office with a dedicated training centre, and reach a team of 25." }
+      { "year": "2025", "title": "50 projects & a bigger home", "text": "We deliver our 50th project, move into our Triplicane, Chennai office with a dedicated training centre, and reach a team of 25." }
     ]
   },
   "team": {
@@ -50,25 +50,25 @@
         "name": "Rahul Deshpande",
         "role": "Founder & CEO",
         "bio": "15 years in insurance distribution and agency development. Led training for two national insurers before founding RX Square.",
-        "image": "https://images.pexels.com/photos/4965009/pexels-photo-4965009.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+        "image": ""
       },
       {
         "name": "Sunita Kulkarni",
         "role": "Head of Training",
         "bio": "Ex-IRDAI exam content reviewer with 18 years in life insurance. Designed the IC-38 methodology behind our 95% pass rate.",
-        "image": "https://images.pexels.com/photos/38758069/pexels-photo-38758069.png?auto=compress&cs=tinysrgb&h=650&w=940"
+        "image": ""
       },
       {
         "name": "Vikram Rao",
         "role": "Head of Engineering",
         "bio": "Full-stack architect with 12 years in fintech and insurtech. Believes every system should model the domain it serves.",
-        "image": "https://images.pexels.com/photos/3932566/pexels-photo-3932566.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+        "image": ""
       },
       {
         "name": "Prakash Nair",
         "role": "Head of Exam Prep & Operations",
         "bio": "Former underwriting and claims leader. Writes the fraud-detection module and keeps the question bank aligned to regulator updates.",
-        "image": "https://images.pexels.com/photos/36292200/pexels-photo-36292200.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+        "image": ""
       }
     ]
   },
@@ -92,7 +92,7 @@
       { "value": 95, "suffix": "%", "label": "Exam success rate" }
     ],
     "highlights": [
-      "Recognised 'Emerging Insurtech Trainer' at the 2024 Pune Fintech Forum",
+      "Recognised 'Emerging Insurtech Trainer' at the 2024 South India Fintech Forum",
       "ISO 9001:2015 certified training delivery processes",
       "Empanelled training partner for three national insurers and two brokers"
     ]

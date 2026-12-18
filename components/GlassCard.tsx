@@ -1,0 +1,67 @@
+"use client";
+
+import { useRef, useState } from "react";
+import { cn } from "@/lib/utils";
+
+interface GlassCardProps {
+  children: React.ReactNode;
+  variant?: "light" | "dark";
+  hover?: boolean;
+  className?: string;
+}
+
+export function GlassCard({
+  children,
+  variant = "light",
+  hover = true,
+  className,
+}: GlassCardProps) {
+  const ref = useRef<HTMLDivElement>(null);
+  const [coords, setCoords] = useState<{ x: number; y: number; active: boolean }>({
+    x: 0,
+    y: 0,
+    active: false,
+  });
+
+  const handleMove = (e: React.MouseEvent<HTMLDivElement>) => {
+    if (!hover || !ref.current) return;
+    const rect = ref.current.getBoundingClientRect();
+    setCoords({
+      x: e.clientX - rect.left,
+      y: e.clientY - rect.top,
+      active: true,
+    });
+  };
+
+  return (
+    <div
+      ref={ref}
+      onMouseMove={handleMove}
+      onMouseLeave={() => setCoords((prev) => ({ ...prev, active: false }))}
+      className={cn(
+        "relative rounded-2xl p-6 sm:p-7 overflow-hidden",
+        variant === "dark" ? "glass-dark text-white" : "glass text-foreground",
+        hover &&
+          "transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-xl",
+        className,
+      )}
+    >
+      {hover && (
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -inset-px transition-opacity duration-300"
+          style={{
+            opacity: coords.active ? 1 : 0,
+            background:
+              variant === "dark"
+                ? `radial-gradient(320px circle at ${coords.x}px ${coords.y}px, rgb(var(--brand-primary) / 0.14), transparent 65%)`
+                : `radial-gradient(320px circle at ${coords.x}px ${coords.y}px, rgb(var(--brand-accent) / 0.1), transparent 65%)`,
+          }}
+        />
+      )}
+      <div className="relative z-10 h-full flex flex-col justify-between">
+        {children}
+      </div>
+    </div>
+  );
+}

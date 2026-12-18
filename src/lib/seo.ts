@@ -1,9 +1,10 @@
+import { createElement } from "react";
 import type { Metadata } from "next";
 import type { Seo } from "@/src/lib/types";
 
 export const SITE_URL = "https://www.rxsquare.in";
 export const SITE_NAME = "RX Square";
-export const DEFAULT_OG_IMAGE = "/logo.png";
+export const DEFAULT_OG_IMAGE = "/logo.webp";
 
 export function buildMetadata(seo: Seo, path: string): Metadata {
   const canonical = seo.canonical ?? `${SITE_URL}${path}`;
@@ -137,10 +138,8 @@ export function articleJsonLd(post: {
 }
 
 export function JsonLd({ data }: { data: object }) {
-  return (
-    <script
-      type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }}
-    />
-  );
+  return createElement("script", {
+    type: "application/ld+json",
+    dangerouslySetInnerHTML: { __html: JSON.stringify(data) },
+  });
 }

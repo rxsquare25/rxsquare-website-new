@@ -1,15 +1,15 @@
 {
   "seo": {
     "title": "Careers at RX Square — Join Our Team",
-    "description": "Open roles at RX Square: trainers, software engineers, content specialists and more. Build a career at the intersection of insurance and technology in Pune.",
-    "keywords": ["insurance trainer jobs", "software developer jobs Pune", "insurtech careers", "content writer insurance"],
+    "description": "Open roles at RX Square: trainers, software engineers, content specialists and more. Build a career at the intersection of insurance and technology in Chennai.",
+    "keywords": ["insurance trainer jobs", "software developer jobs Chennai", "insurtech careers", "content writer insurance"],
     "canonical": "https://www.rxsquare.in/careers"
   },
   "hero": {
     "eyebrow": "Careers",
     "title": "Build your career where insurance meets technology",
-    "subtitle": "We're a 25-person team in Pune that trains thousands and ships real software. If you like ownership, honest feedback and work that matters — talk to us.",
-    "image": "https://images.pexels.com/photos/7433869/pexels-photo-7433869.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "subtitle": "We're a 25-person team in Chennai that trains thousands and ships real software. If you like ownership, honest feedback and work that matters — talk to us.",
+    "image": "/images/corporate-meeting.jpg",
     "imageAlt": "RX Square team members collaborating in the office"
   },
   "perks": [
@@ -28,9 +28,9 @@
       "title": "Insurance Trainer (IC-38 & POSP)",
       "department": "Training",
       "type": "Full-time",
-      "location": "Pune (Hybrid)",
+      "location": "Chennai (Hybrid)",
       "experience": "3+ years",
-      "description": "Lead IC-38 and POSP batches — both classroom in Pune and live-online — helping career switchers and fresh graduates clear their licensing exams with confidence.",
+      "description": "Lead IC-38 and POSP batches — both classroom in Chennai and live-online — helping career switchers and fresh graduates clear their licensing exams with confidence.",
       "responsibilities": [
         "Deliver IC-38 and POSP sessions following our structured curriculum",
         "Track cohort performance and personalise remediation for at-risk students",
@@ -49,7 +49,7 @@
       "title": "Full-Stack Engineer (React / Node.js)",
       "department": "Engineering",
       "type": "Full-time",
-      "location": "Pune (Hybrid)",
+      "location": "Chennai (Hybrid)",
       "experience": "2–5 years",
       "description": "Build insurance platforms end to end — policy admin, agent portals and claims tools — working directly with clients who know their domain deeply.",
       "responsibilities": [
@@ -91,7 +91,7 @@
       "title": "Business Development Executive",
       "department": "Sales",
       "type": "Full-time",
-      "location": "Pune (On-site)",
+      "location": "Chennai (On-site)",
       "experience": "1–3 years",
       "description": "Grow our corporate training and software pipeline — meeting L&D heads, insurers and brokers, and guiding them from first call to signed proposal.",
       "responsibilities": [
@@ -112,7 +112,7 @@
       "title": "Student Success Intern",
       "department": "Operations",
       "type": "Internship",
-      "location": "Pune (On-site)",
+      "location": "Chennai (On-site)",
       "experience": "0–1 years",
       "description": "A 6-month internship supporting our students from enrolment to exam day — the front line of the RX Square experience, with a conversion path to a full-time role.",
       "responsibilities": [

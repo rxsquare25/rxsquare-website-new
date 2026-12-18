@@ -9,7 +9,7 @@
     "eyebrow": "Software Development",
     "title": "Insurance software, built by people who get insurance",
     "subtitle": "Policy admin, distribution, claims and CRM systems that speak your language — commissions, riders, renewal cycles and all.",
-    "image": "https://images.pexels.com/photos/6804068/pexels-photo-6804068.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image": "/images/software-engineering.jpg",
     "imageAlt": "RX Square engineering team building insurance software together"
   },
   "offerings": {
@@ -55,7 +55,7 @@
         "challenge": "Commission disputes consumed two finance staff full-time, and agents waited weeks for statements.",
         "solution": "A self-service portal with a rules-based commission engine, per-policy breakdowns and instant payout visibility.",
         "result": "Disputes fell to near zero and agent onboarding time dropped 60%.",
-        "image": "https://images.pexels.com/photos/1181271/pexels-photo-1181271.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+        "image": "/images/software-engineering.jpg"
       },
       {
         "client": "ClaimBridge TPA",
@@ -63,7 +63,7 @@
         "challenge": "Paper-based claim files caused 12-day average settlement times and frequent document loss.",
         "solution": "Digital FNOL, checklist-driven adjudication, automated customer status updates and SLA dashboards.",
         "result": "Average settlement time cut to 4 days; document loss eliminated.",
-        "image": "https://images.pexels.com/photos/6804594/pexels-photo-6804594.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+        "image": "/images/corporate-meeting.jpg"
       },
       {
         "client": "WealthMitra",
@@ -71,7 +71,7 @@
         "challenge": "Customers called the helpdesk for basic tasks: due dates, documents and payment status.",
         "solution": "A React Native app with policy wallet, UPI premium payments, renewal reminders and a document vault.",
         "result": "Helpdesk volume dropped 45% in six months; app rating 4.6 stars.",
-        "image": "https://images.pexels.com/photos/3361483/pexels-photo-3361483.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+        "image": "/images/hero-rx-square.jpg"
       }
     ]
   },

@@ -1,16 +1,16 @@
 {
   "seo": {
     "title": "RX Square — Train. Build. Succeed.",
-    "description": "RX Square is a Pune-based IT and training company offering insurance training (IC-38, IRDAI), custom software development and exam preparation question banks. 5+ years, 1000+ students, 50+ projects.",
+    "description": "RX Square is a Chennai-based IT and training company offering insurance training (IC-38, IRDAI), custom software development and exam preparation question banks. 5+ years, 1000+ students, 50+ projects.",
     "keywords": ["RX Square", "insurance training", "IC-38 exam", "software development", "mock tests", "IRDAI"],
-    "ogImage": "/logo.png"
+    "ogImage": "/logo.webp"
   },
   "site": {
     "name": "RX Square",
     "tagline": "Train. Build. Succeed.",
     "founded": 2021,
     "url": "https://www.rxsquare.in",
-    "logo": "/logo.png",
+    "logo": "/logo.webp",
     "logoAlt": "RX Square logo",
     "description": "Insurance training, custom software development and exam preparation — under one roof."
   },
@@ -30,14 +30,17 @@
     "cta": { "label": "Get a Quote", "href": "/enquiry" }
   },
   "contact": {
-    "phone": "+91 98765 43210",
-    "phoneHref": "tel:+919876543210",
-    "whatsapp": "https://wa.me/919876543210",
+    "phone": "+91 94458 44624",
+    "phoneHref": "tel:+919445844624",
+    "secondaryPhone": "+91 63853 33384",
+    "secondaryPhoneHref": "tel:+916385333384",
+    "whatsapp": "https://wa.me/919445844624",
     "whatsappMessage": "Hi RX Square! I'd like to know more about your services.",
-    "email": "hello@rxsquare.in",
-    "address": "4th Floor, Ashoka Arcade, Baner Road, Pune, Maharashtra 411045",
+    "email": "info@rxsquare.in",
+    "secondaryEmail": "contact@rxsquare.in",
+    "address": "2nd Floor, 37, Pycrofts Rd, Narayana Krishnaraja Puram, Triplicane, Chennai, Tamil Nadu 600005",
     "hours": "Mon–Sat, 9:30 AM – 6:30 PM IST",
-    "mapEmbed": "https://www.google.com/maps?q=Baner%20Road%2C%20Pune%2C%20Maharashtra%20411045&output=embed"
+    "mapEmbed": "https://www.google.com/maps?q=2nd%20Floor%2C%2037%2C%20Pycrofts%20Rd%2C%20Narayana%20Krishnaraja%20Puram%2C%20Triplicane%2C%20Chennai%2C%20Tamil%20Nadu%20600005&output=embed"
   },
   "socials": [
     { "label": "LinkedIn", "href": "https://www.linkedin.com/company/rxsquare" },

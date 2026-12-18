@@ -19,7 +19,7 @@
       "date": "2026-11-14",
       "author": "Sunita Kulkarni",
       "readTime": "7 min read",
-      "image": "https://images.pexels.com/photos/7092523/pexels-photo-7092523.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "image": "/images/exam-preparation.jpg",
       "tags": ["IC-38", "study plan", "IRDAI"],
       "body": [
         {
@@ -60,7 +60,7 @@
       "date": "2026-10-02",
       "author": "Vikram Rao",
       "readTime": "6 min read",
-      "image": "https://images.pexels.com/photos/48606/pexels-photo-48606.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "image": "/images/software-engineering.jpg",
       "tags": ["insurtech", "policy management", "buyers guide"],
       "body": [
         {
@@ -97,7 +97,7 @@
       "date": "2026-09-18",
       "author": "Sunita Kulkarni",
       "readTime": "5 min read",
-      "image": "https://images.pexels.com/photos/7734651/pexels-photo-7734651.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "image": "/images/training-classroom.jpg",
       "tags": ["POSP", "career", "licensing"],
       "body": [
         {
@@ -130,7 +130,7 @@
       "date": "2026-08-05",
       "author": "Prakash Nair",
       "readTime": "8 min read",
-      "image": "https://images.pexels.com/photos/10341357/pexels-photo-10341357.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "image": "/images/corporate-meeting.jpg",
       "tags": ["claims", "fraud", "underwriting"],
       "body": [
         {
@@ -167,7 +167,7 @@
       "date": "2026-06-21",
       "author": "Vikram Rao",
       "readTime": "6 min read",
-      "image": "https://images.pexels.com/photos/4050451/pexels-photo-4050451.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "image": "/images/software-engineering.jpg",
       "tags": ["agent portal", "insurtech", "UX"],
       "body": [
         {
@@ -197,7 +197,7 @@
       "date": "2026-05-09",
       "author": "Prakash Nair",
       "readTime": "9 min read",
-      "image": "https://images.pexels.com/photos/7735626/pexels-photo-7735626.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "image": "/images/hero-rx-square.jpg",
       "tags": ["IRDAI", "compliance", "regulation"],
       "body": [
         {
