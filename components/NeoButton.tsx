@@ -3,7 +3,7 @@ import { cn } from "@/lib/utils";
 
 interface NeoButtonProps
   extends React.ButtonHTMLAttributes<HTMLButtonElement> {
-  variant?: "gold" | "glass" | "neo" | "outline";
+  variant?: "gold" | "blue" | "glass" | "neo" | "outline";
   size?: "sm" | "md" | "lg";
   href?: string;
   children: React.ReactNode;
@@ -21,19 +21,21 @@ export function NeoButton({
 }: NeoButtonProps) {
   const sizeClass =
     size === "sm"
-      ? "px-4 py-2 text-sm"
+      ? "px-5 py-2 text-sm"
       : size === "lg"
         ? "px-7 py-3.5 text-base"
-        : "px-5 py-2.5 text-sm";
+        : "px-6 py-2.5 text-sm";
 
   const variantClass =
     variant === "gold"
       ? "neo-gold font-semibold"
-      : variant === "glass"
-        ? "neo-glass text-white font-medium"
-        : variant === "neo"
-          ? "neo text-navy font-semibold"
-          : "rounded-2xl border border-navy/15 bg-white/80 text-navy font-medium hover:bg-navy/5 transition-colors";
+      : variant === "blue"
+        ? "btn-blue font-semibold"
+        : variant === "glass"
+          ? "neo-glass text-white font-medium"
+          : variant === "neo"
+            ? "neo text-navy font-semibold"
+            : "rounded-full border border-navy/15 bg-white text-navy font-medium hover:border-gold/70 hover:bg-gold/[0.06] transition-colors";
 
   const classes = cn(
     "inline-flex items-center justify-center gap-2 whitespace-nowrap shrink-0 focus-ring disabled:opacity-60 disabled:pointer-events-none",

@@ -38,7 +38,7 @@ export default function ContactPage() {
       >
         <DemoTriggerButton
           label="Book a Free Demo"
-          variant="gold"
+          variant="blue"
           size="lg"
         />
       </PageHero>
@@ -113,7 +113,7 @@ export default function ContactPage() {
 
             <div className="rounded-2xl overflow-hidden border border-navy/15 shadow-lg bg-white h-80">
               <iframe
-                title="RX Square Pune Office Location"
+                title="RX Square Chennai Office Location"
                 src={globalData.contact.mapEmbed}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"

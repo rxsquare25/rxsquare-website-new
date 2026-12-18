@@ -46,7 +46,7 @@ export default function EnquiryPage() {
 
           <aside className="lg:col-span-4">
             <GlassCard variant="dark">
-              <p className="text-xs font-semibold uppercase tracking-wider text-teal mb-2">
+              <p className="text-xs font-semibold uppercase tracking-wider text-gold mb-2">
                 Our Process
               </p>
               <h2 className="font-display text-xl font-bold text-white mb-5">

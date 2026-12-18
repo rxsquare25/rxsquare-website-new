@@ -88,7 +88,7 @@ export default function SoftwareDevelopmentPage() {
                   {group.items.map((tech) => (
                     <li key={tech} className="flex items-center gap-2">
                       <Check
-                        className="h-4 w-4 text-teal shrink-0"
+                        className="h-4 w-4 text-gold shrink-0"
                         aria-hidden="true"
                       />
                       <span>{tech}</span>
@@ -238,7 +238,9 @@ export default function SoftwareDevelopmentPage() {
                     {plan.features.map((feat) => (
                       <li key={feat} className="flex items-start gap-2.5">
                         <Check
-                          className="h-4 w-4 text-teal shrink-0 mt-0.5"
+                          className={`h-4 w-4 shrink-0 mt-0.5 ${
+                            plan.popular ? "text-gold" : "text-teal"
+                          }`}
                           aria-hidden="true"
                         />
                         <span

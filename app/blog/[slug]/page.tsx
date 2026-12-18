@@ -87,8 +87,8 @@ export default function BlogPostPage({
         subtitle={post.excerpt}
         breadcrumbs={crumbs}
       >
-        <p className="text-sm font-medium text-white/75">
-          Written by <span className="text-gold">{post.author}</span>
+        <p className="text-sm font-medium text-navy/70">
+          Written by <span className="text-blue font-semibold">{post.author}</span>
         </p>
       </PageHero>
 

@@ -94,14 +94,14 @@ export default function CourseDetailPage({
         breadcrumbs={crumbs}
       >
         <div className="flex flex-wrap items-center gap-4">
-          <NeoButton href="/enquiry" variant="gold" size="lg">
+          <NeoButton href="/enquiry" variant="blue" size="lg">
             Enroll / Enquire
             <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </NeoButton>
           <DemoTriggerButton
             label="Book a Free Demo"
             interest={course.title}
-            variant="glass"
+            variant="neo"
             size="lg"
           />
         </div>
@@ -171,7 +171,7 @@ export default function CourseDetailPage({
           {/* Sidebar */}
           <aside className="lg:col-span-4 space-y-6">
             <GlassCard variant="dark">
-              <p className="text-xs font-semibold uppercase tracking-wider text-teal mb-2">
+              <p className="text-xs font-semibold uppercase tracking-wider text-gold mb-2">
                 Program Details
               </p>
               <div className="font-display text-3xl font-bold text-gold tabular-nums">

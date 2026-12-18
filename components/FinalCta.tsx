@@ -29,11 +29,11 @@ export function FinalCta({
           <div className="relative overflow-hidden rounded-3xl bg-mesh-dark text-white px-6 py-12 sm:px-12 sm:py-16 shadow-2xl border border-white/10">
             <div
               aria-hidden="true"
-              className="blob absolute -top-20 right-10 h-64 w-64 bg-gold/25"
+              className="blob absolute -top-20 right-10 h-64 w-64 bg-blue/25"
             />
             <div
               aria-hidden="true"
-              className="blob absolute -bottom-24 left-10 h-64 w-64 bg-teal/20"
+              className="blob absolute -bottom-24 left-10 h-64 w-64 bg-gold/20"
             />
             <div className="relative z-10 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
               <div className="max-w-2xl">

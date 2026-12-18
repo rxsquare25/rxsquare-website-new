@@ -61,7 +61,7 @@ export function SectionHeader({
         <p
           className={cn(
             "text-xs font-semibold tracking-wider uppercase mb-3",
-            dark ? "text-teal" : "text-teal",
+            dark ? "text-gold" : "text-gold-ink",
           )}
         >
           {eyebrow}

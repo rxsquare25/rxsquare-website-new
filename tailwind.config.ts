@@ -17,6 +17,7 @@ const config: Config = {
         gold: "rgb(var(--brand-primary) / <alpha-value>)",
         navy: "rgb(var(--brand-secondary) / <alpha-value>)",
         teal: "rgb(var(--brand-accent) / <alpha-value>)",
+        blue: "rgb(var(--brand-accent) / <alpha-value>)",
         background: "hsl(var(--background))",
         foreground: "hsl(var(--foreground))",
         primary: {

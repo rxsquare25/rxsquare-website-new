@@ -68,7 +68,7 @@ export function Footer() {
             </p>
             <div className="space-y-2.5 text-sm text-white/75">
               <div className="flex items-start gap-2.5">
-                <Phone className="h-4 w-4 text-teal shrink-0 mt-1" aria-hidden="true" />
+                <Phone className="h-4 w-4 text-gold shrink-0 mt-1" aria-hidden="true" />
                 <div className="flex flex-wrap items-center gap-x-2 gap-y-1 tabular-nums">
                   <a
                     href={globalData.contact.phoneHref}
@@ -90,7 +90,7 @@ export function Footer() {
                 </div>
               </div>
               <div className="flex items-start gap-2.5">
-                <Mail className="h-4 w-4 text-teal shrink-0 mt-1" aria-hidden="true" />
+                <Mail className="h-4 w-4 text-gold shrink-0 mt-1" aria-hidden="true" />
                 <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
                   <a
                     href={`mailto:${globalData.contact.email}`}
@@ -112,7 +112,7 @@ export function Footer() {
                 </div>
               </div>
               <div className="flex items-start gap-2.5">
-                <MapPin className="h-4 w-4 text-teal shrink-0 mt-0.5" aria-hidden="true" />
+                <MapPin className="h-4 w-4 text-gold shrink-0 mt-0.5" aria-hidden="true" />
                 <span>{globalData.contact.address}</span>
               </div>
             </div>
@@ -163,7 +163,7 @@ export function Footer() {
               {globalData.footer.newsletter.subtitle}
             </p>
             {subscribed ? (
-              <div className="flex items-center gap-2.5 rounded-2xl bg-teal/15 border border-teal/30 p-3.5 text-sm text-teal">
+              <div className="flex items-center gap-2.5 rounded-2xl bg-gold/15 border border-gold/30 p-3.5 text-sm text-gold">
                 <CheckCircle2 className="h-4 w-4 shrink-0" aria-hidden="true" />
                 <span>You&apos;re subscribed!</span>
               </div>

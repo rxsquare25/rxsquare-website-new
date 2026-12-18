@@ -203,7 +203,7 @@ export default function AboutPage() {
           <div className="grid gap-4 md:grid-cols-3">
             {aboutData.achievements.highlights.map((h) => (
               <GlassCard variant="dark" key={h} className="flex items-start gap-3">
-                <Award className="h-5 w-5 text-teal shrink-0 mt-0.5" aria-hidden="true" />
+                <Award className="h-5 w-5 text-gold shrink-0 mt-0.5" aria-hidden="true" />
                 <p className="text-sm text-white/85 leading-relaxed">{h}</p>
               </GlassCard>
             ))}

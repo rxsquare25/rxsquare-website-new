@@ -6,11 +6,11 @@ export interface ThemeColors {
 
 export const defaultTheme: ThemeColors = {
   primary: "#F9B21A",
-  secondary: "#0B1220",
-  accent: "#4F7CFF",
+  secondary: "#231F1A",
+  accent: "#B45309",
 };
 
-export const STORAGE_KEY = "rxsquare-theme-v2";
+export const STORAGE_KEY = "rxsquare-theme-v4";
 
 function hexToRgbTriplet(hex: string): string {
   const clean = hex.replace("#", "");

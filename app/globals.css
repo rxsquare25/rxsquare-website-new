@@ -2,42 +2,30 @@
 @tailwind components;
 @tailwind utilities;
 
-@property --border-angle {
-  syntax: "<angle>";
-  inherits: false;
-  initial-value: 0deg;
-}
-
-@keyframes border-spin {
-  to {
-    --border-angle: 360deg;
-  }
-}
-
-/* ---- Brand palette: rgb triplets fed by /src/config/theme.ts ---- */
+/* ---- Brand palette: 3 warm gold-harmonized colors fed by /src/config/theme.ts ---- */
 :root {
-  --brand-primary: 249 178 26;   /* brand gold   #F9B21A */
-  --brand-secondary: 11 18 32;   /* deep navy    #0B1220 */
-  --brand-accent: 79 124 255;    /* electric blue #4F7CFF */
+  --brand-primary: 249 178 26;   /* brand gold     #F9B21A */
+  --brand-secondary: 35 31 26;   /* warm charcoal  #231F1A */
+  --brand-accent: 180 83 9;      /* warm amber     #B45309 */
 
   --background: 0 0% 100%;
-  --foreground: 217 33% 9%;
+  --foreground: 33 15% 12%;
   --card: 0 0% 100%;
-  --card-foreground: 217 33% 9%;
+  --card-foreground: 33 15% 12%;
   --popover: 0 0% 100%;
-  --popover-foreground: 217 33% 9%;
+  --popover-foreground: 33 15% 12%;
   --primary: 41 95% 54%;
-  --primary-foreground: 222 47% 6%;
-  --secondary: 222 47% 6%;
+  --primary-foreground: 33 15% 12%;
+  --secondary: 33 15% 12%;
   --secondary-foreground: 0 0% 100%;
-  --muted: 220 14% 96%;
-  --muted-foreground: 215 16% 40%;
-  --accent: 225 100% 65%;
+  --muted: 39 100% 97%;
+  --muted-foreground: 33 10% 42%;
+  --accent: 26 90% 37%;
   --accent-foreground: 0 0% 100%;
   --destructive: 0 84% 55%;
   --destructive-foreground: 0 0% 98%;
-  --border: 220 13% 91%;
-  --input: 220 13% 91%;
+  --border: 35 20% 90%;
+  --input: 35 20% 90%;
   --ring: 41 95% 54%;
   --radius: 1rem;
 }
@@ -55,7 +43,8 @@
     font-feature-settings: "rlig" 1, "calt" 1;
   }
   ::selection {
-    background: rgb(var(--brand-primary) / 0.35);
+    background: rgb(var(--brand-primary) / 0.3);
+    color: rgb(var(--brand-secondary));
   }
   h1, h2, h3, h4 {
     font-family: var(--font-plus-jakarta), system-ui, sans-serif;
@@ -67,161 +56,157 @@
     @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
   }
   .glass-nav {
-    background: rgb(var(--brand-secondary) / 0.94);
+    background: rgb(255 255 255 / 0.94);
     backdrop-filter: blur(18px);
     -webkit-backdrop-filter: blur(18px);
   }
   .glass {
-    background: rgb(255 255 255 / 0.78);
-    backdrop-filter: blur(18px);
-    -webkit-backdrop-filter: blur(18px);
+    background: #ffffff;
     border: 1px solid rgb(var(--brand-secondary) / 0.08);
     box-shadow:
-      0 10px 30px rgb(11 18 32 / 0.06),
-      0 1px 2px rgb(11 18 32 / 0.04);
+      0 8px 28px rgb(var(--brand-secondary) / 0.05),
+      0 1px 2px rgb(var(--brand-secondary) / 0.03);
   }
   .glass-dark {
-    background: rgb(var(--brand-secondary) / 0.72);
-    backdrop-filter: blur(18px);
-    -webkit-backdrop-filter: blur(18px);
+    background: color-mix(in srgb, rgb(var(--brand-secondary)) 93%, white 7%);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
     border: 1px solid rgb(255 255 255 / 0.14);
     box-shadow:
-      0 12px 34px rgb(0 0 0 / 0.3),
+      0 16px 38px rgb(var(--brand-secondary) / 0.22),
       inset 0 1px 0 rgb(255 255 255 / 0.08);
   }
 
-  /* Neumorphic button: raised light surface */
+  /* Crisp secondary white pill button */
   .neo {
     position: relative;
-    border-radius: 1rem;
-    background: linear-gradient(145deg, #ffffff, #eef2f7);
+    border-radius: 9999px;
+    background: #ffffff;
     color: rgb(var(--brand-secondary));
-    border: 1px solid rgb(var(--brand-secondary) / 0.1);
-    box-shadow:
-      6px 6px 14px rgb(11 18 32 / 0.12),
-      -6px -6px 14px rgb(255 255 255 / 0.95);
-    transition: box-shadow 180ms ease, transform 180ms ease, border-color 180ms ease;
+    border: 1px solid rgb(var(--brand-secondary) / 0.14);
+    box-shadow: 0 3px 10px rgb(var(--brand-secondary) / 0.05);
+    transition: box-shadow 180ms ease, transform 180ms ease, border-color 180ms ease, background 180ms ease;
   }
   .neo:hover {
-    transform: translateY(-2px);
-    border-color: rgb(var(--brand-primary) / 0.5);
+    transform: translateY(-1px);
+    border-color: rgb(var(--brand-primary) / 0.75);
+    background: rgb(var(--brand-primary) / 0.07);
+    box-shadow: 0 8px 20px rgb(var(--brand-secondary) / 0.08);
   }
   .neo:active,
   .neo[data-pressed="true"] {
     transform: translateY(0);
-    box-shadow:
-      inset 4px 4px 9px rgb(11 18 32 / 0.15),
-      inset -4px -4px 9px rgb(255 255 255 / 0.9);
+    box-shadow: inset 0 2px 4px rgb(var(--brand-secondary) / 0.08);
   }
 
-  /* Neumorphic button: glass variant on dark surfaces */
+  /* Dark glass pill button */
   .neo-glass {
     position: relative;
-    border-radius: 1rem;
+    border-radius: 9999px;
     background: rgb(255 255 255 / 0.1);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
     color: #ffffff;
-    border: 1px solid rgb(255 255 255 / 0.22);
-    box-shadow:
-      0 8px 24px rgb(0 0 0 / 0.28),
-      inset 0 1px 0 rgb(255 255 255 / 0.2);
+    border: 1px solid rgb(255 255 255 / 0.24);
     transition: box-shadow 180ms ease, transform 180ms ease, background 180ms ease, border-color 180ms ease;
   }
   .neo-glass:hover {
     background: rgb(255 255 255 / 0.18);
-    border-color: rgb(var(--brand-primary) / 0.55);
-    transform: translateY(-2px);
+    border-color: rgb(var(--brand-primary) / 0.7);
+    transform: translateY(-1px);
   }
   .neo-glass:active {
     transform: translateY(0);
-    box-shadow:
-      inset 4px 4px 10px rgb(0 0 0 / 0.35),
-      inset -3px -3px 8px rgb(255 255 255 / 0.08);
   }
 
-  /* Primary gold neo CTA with refined rotating shimmer border */
+  /* Warm Amber Accent Pill CTA */
+  .btn-blue {
+    position: relative;
+    border-radius: 9999px;
+    background: rgb(var(--brand-accent));
+    color: #ffffff;
+    border: 1px solid rgb(var(--brand-accent));
+    box-shadow:
+      0 8px 20px rgb(var(--brand-accent) / 0.25),
+      inset 0 1px 0 rgb(255 255 255 / 0.2);
+    transition: box-shadow 180ms ease, transform 180ms ease, filter 180ms ease;
+  }
+  .btn-blue:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.06);
+    box-shadow:
+      0 12px 26px rgb(var(--brand-accent) / 0.34),
+      inset 0 1px 0 rgb(255 255 255 / 0.25);
+  }
+  .btn-blue:active {
+    transform: translateY(0);
+  }
+
+  /* Primary Brand Gold Pill CTA */
   .neo-gold {
     position: relative;
-    border-radius: 1rem;
-    border: 1.5px solid transparent;
-    background:
-      linear-gradient(
-        135deg,
-        color-mix(in srgb, rgb(var(--brand-primary)) 86%, white 14%) 0%,
-        rgb(var(--brand-primary)) 55%,
-        color-mix(in srgb, rgb(var(--brand-primary)) 92%, rgb(var(--brand-secondary)) 8%) 100%
-      ) padding-box,
-      conic-gradient(
-        from var(--border-angle),
-        rgb(var(--brand-primary)) 0deg,
-        rgb(var(--brand-primary)) 215deg,
-        color-mix(in srgb, rgb(var(--brand-primary)) 35%, white 65%) 270deg,
-        rgb(var(--brand-accent)) 315deg,
-        rgb(var(--brand-primary)) 360deg
-      ) border-box;
+    border-radius: 9999px;
+    border: 1px solid color-mix(in srgb, rgb(var(--brand-primary)) 86%, rgb(var(--brand-secondary)) 14%);
+    background: linear-gradient(
+      180deg,
+      color-mix(in srgb, rgb(var(--brand-primary)) 88%, white 12%) 0%,
+      rgb(var(--brand-primary)) 100%
+    );
     color: rgb(var(--brand-secondary));
-    animation: border-spin 3.8s linear infinite;
     box-shadow:
-      0 10px 26px rgb(var(--brand-primary) / 0.32),
-      0 4px 10px rgb(11 18 32 / 0.16),
-      inset 0 1px 0 rgb(255 255 255 / 0.65);
+      0 8px 20px rgb(var(--brand-primary) / 0.28),
+      inset 0 1px 0 rgb(255 255 255 / 0.48);
     transition: box-shadow 180ms ease, transform 180ms ease, filter 180ms ease;
   }
   .neo-gold:hover {
-    transform: translateY(-2px);
+    transform: translateY(-1px);
     filter: brightness(1.04);
     box-shadow:
-      0 14px 32px rgb(var(--brand-primary) / 0.44),
-      0 6px 14px rgb(var(--brand-accent) / 0.24),
-      inset 0 1px 0 rgb(255 255 255 / 0.75);
+      0 12px 26px rgb(var(--brand-primary) / 0.38),
+      inset 0 1px 0 rgb(255 255 255 / 0.62);
   }
   .neo-gold:active {
     transform: translateY(0);
-    box-shadow:
-      inset 4px 4px 10px rgb(120 70 0 / 0.35),
-      inset -3px -3px 8px rgb(255 255 255 / 0.4),
-      0 4px 12px rgb(var(--brand-primary) / 0.25);
+    box-shadow: inset 0 2px 5px rgb(120 70 0 / 0.25);
   }
 
-  /* Rotating 3-color brand border ring */
-  .neo-rainbow-border {
-    border: 1.5px solid transparent;
-    background:
-      linear-gradient(rgb(var(--brand-secondary)), rgb(var(--brand-secondary))) padding-box,
-      conic-gradient(
-        from var(--border-angle),
-        rgb(var(--brand-primary)),
-        rgb(var(--brand-accent)),
-        rgb(var(--brand-primary))
-      ) border-box;
-    animation: border-spin 4.5s linear infinite;
+  /* High-contrast warm amber-gold text for small labels on light backgrounds */
+  .text-gold-ink {
+    color: color-mix(in srgb, rgb(var(--brand-accent)) 85%, rgb(var(--brand-secondary)) 15%);
   }
 
   .text-gradient-gold {
-    background: linear-gradient(
-      120deg,
-      rgb(var(--brand-primary)),
-      color-mix(in srgb, rgb(var(--brand-primary)) 70%, white 30%)
-    );
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
+    color: rgb(var(--brand-primary));
   }
+
+  /* Crisp Diagonal Split White + Warm Cream Hero Backdrop */
+  .bg-hero-diagonal {
+    background:
+      linear-gradient(
+        118deg,
+        #ffffff 0%,
+        #ffffff 56%,
+        color-mix(in srgb, rgb(var(--brand-primary)) 10%, white 90%) 56.1%,
+        color-mix(in srgb, rgb(var(--brand-primary)) 5%, white 95%) 100%
+      );
+  }
+
+  /* Warm soft cream tint background alternating with white */
   .bg-mesh {
     background:
-      radial-gradient(600px circle at 15% 20%, rgb(var(--brand-primary) / 0.14), transparent 55%),
-      radial-gradient(700px circle at 85% 15%, rgb(var(--brand-accent) / 0.11), transparent 55%),
-      radial-gradient(800px circle at 50% 100%, rgb(var(--brand-secondary) / 0.06), transparent 60%),
-      #f8fafc;
+      radial-gradient(760px circle at 10% 0%, rgb(var(--brand-primary) / 0.09), transparent 58%),
+      radial-gradient(640px circle at 90% 100%, rgb(var(--brand-accent) / 0.06), transparent 58%),
+      color-mix(in srgb, rgb(var(--brand-primary)) 4%, white 96%);
   }
+
+  /* Warm Deep Charcoal + Gold Glow Dark Band */
   .bg-mesh-dark {
     background:
-      radial-gradient(700px circle at 20% 25%, rgb(var(--brand-primary) / 0.16), transparent 55%),
-      radial-gradient(800px circle at 80% 10%, rgb(var(--brand-accent) / 0.12), transparent 55%),
-      radial-gradient(900px circle at 50% 110%, rgb(var(--brand-primary) / 0.1), transparent 60%),
+      radial-gradient(760px circle at 15% 15%, rgb(var(--brand-primary) / 0.16), transparent 55%),
+      radial-gradient(700px circle at 85% 90%, rgb(var(--brand-accent) / 0.15), transparent 55%),
       rgb(var(--brand-secondary));
   }
+
   .blob {
     border-radius: 9999px;
     filter: blur(70px);

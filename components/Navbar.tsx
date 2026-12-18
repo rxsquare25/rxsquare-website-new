@@ -85,9 +85,9 @@ export function Navbar() {
   }, []);
 
   return (
-    <header className="sticky top-0 z-40 w-full border-0 glass-nav bg-navy/95 text-white shadow-[0_8px_28px_rgb(11_18_32/0.35)]">
-      <div className="container-x flex h-16 items-center justify-between gap-8">
-        {/* Zone 1: Brand logo */}
+    <header className="sticky top-0 z-40 w-full px-3 sm:px-6 pt-3 pb-1 pointer-events-none">
+      <div className="pointer-events-auto mx-auto max-w-6xl rounded-full glass-nav border border-navy/[0.08] px-5 sm:px-7 h-16 flex items-center justify-between gap-8 shadow-[0_10px_34px_rgb(var(--brand-secondary)/0.07)] text-navy">
+        {/* Zone 1: Brand logo cleanly set on crisp white pill bar */}
         <Link
           href="/"
           className="focus-ring rounded-lg shrink-0"
@@ -102,7 +102,7 @@ export function Navbar() {
         {/* Zone 2: Primary navigation links (single-line) */}
         <nav
           aria-label="Primary"
-          className="hidden lg:flex items-center gap-6 text-sm font-medium text-white/80"
+          className="hidden lg:flex items-center gap-6 text-sm font-medium text-navy/80"
         >
           {primaryLinks.map((item) => {
             const active =
@@ -116,8 +116,8 @@ export function Navbar() {
                 className={cn(
                   "whitespace-nowrap shrink-0 py-1.5 transition-colors border-b-2 focus-ring rounded-t",
                   active
-                    ? "text-gold border-gold"
-                    : "border-transparent hover:text-white hover:border-gold/40",
+                    ? "text-gold-ink border-gold font-semibold"
+                    : "border-transparent hover:text-navy hover:border-gold/50",
                 )}
               >
                 {item.label}
@@ -140,8 +140,8 @@ export function Navbar() {
                 className={cn(
                   "inline-flex items-center gap-1 whitespace-nowrap shrink-0 py-1.5 border-b-2 transition-colors focus-ring rounded-t",
                   isMoreActive || moreOpen
-                    ? "text-gold border-gold"
-                    : "border-transparent text-white/80 hover:text-white",
+                    ? "text-gold-ink border-gold font-semibold"
+                    : "border-transparent text-navy/80 hover:text-navy",
                 )}
               >
                 More
@@ -164,7 +164,7 @@ export function Navbar() {
                     role="menu"
                     className="absolute left-1/2 -translate-x-1/2 top-full pt-3 w-72 z-50"
                   >
-                    <div className="rounded-2xl bg-navy/95 backdrop-blur-xl border border-gold/25 p-2 shadow-2xl space-y-1">
+                    <div className="rounded-2xl bg-white border border-navy/10 p-2 shadow-[0_20px_50px_rgb(var(--brand-secondary)/0.14)] space-y-1">
                       {moreLinks.map((item) => {
                         const active = pathname.startsWith(item.href);
                         const meta = MORE_META[item.href];
@@ -179,8 +179,8 @@ export function Navbar() {
                             className={cn(
                               "group flex items-start gap-3 rounded-xl px-3 py-2.5 transition-colors focus-ring",
                               active
-                                ? "bg-gold/15 text-gold"
-                                : "text-white/85 hover:bg-white/10 hover:text-white",
+                                ? "bg-gold/15 text-navy"
+                                : "text-navy/85 hover:bg-gold/10 hover:text-navy",
                             )}
                           >
                             <span
@@ -188,7 +188,7 @@ export function Navbar() {
                                 "mt-0.5 flex h-8 w-8 items-center justify-center rounded-lg shrink-0 transition-colors",
                                 active
                                   ? "bg-gold text-navy"
-                                  : "bg-white/10 text-teal group-hover:bg-gold/20 group-hover:text-gold",
+                                  : "bg-gold/15 text-gold-ink group-hover:bg-gold group-hover:text-navy",
                               )}
                             >
                               <Icon className="h-4 w-4" aria-hidden="true" />
@@ -198,7 +198,7 @@ export function Navbar() {
                                 {item.label}
                               </span>
                               {meta?.hint && (
-                                <span className="block text-xs text-white/55 mt-0.5 truncate">
+                                <span className="block text-xs text-navy/55 mt-0.5 truncate">
                                   {meta.hint}
                                 </span>
                               )}
@@ -214,7 +214,7 @@ export function Navbar() {
           )}
         </nav>
 
-        {/* Zone 3: Single primary action + Mobile toggle */}
+        {/* Zone 3: Single primary gold pill action + Mobile toggle */}
         <div className="flex items-center gap-3 shrink-0">
           <div className="hidden sm:block">
             <NeoButton href={globalData.navbar.cta.href} variant="gold" size="sm">
@@ -226,7 +226,7 @@ export function Navbar() {
             onClick={() => setMobileOpen((v) => !v)}
             aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"}
             aria-expanded={mobileOpen}
-            className="lg:hidden inline-flex h-10 w-10 items-center justify-center rounded-xl border border-gold/25 bg-white/5 text-white hover:bg-white/10 focus-ring"
+            className="lg:hidden inline-flex h-10 w-10 items-center justify-center rounded-full border border-navy/15 bg-white text-navy hover:bg-gold/10 focus-ring"
           >
             {mobileOpen ? (
               <X className="h-5 w-5" aria-hidden="true" />
@@ -245,7 +245,7 @@ export function Navbar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -8 }}
             transition={{ duration: 0.18 }}
-            className="lg:hidden border-t border-gold/15 bg-navy px-4 py-5 space-y-4"
+            className="pointer-events-auto lg:hidden mx-auto max-w-6xl mt-2 rounded-3xl border border-navy/10 bg-white px-5 py-5 space-y-4 shadow-2xl"
           >
             <nav aria-label="Mobile" className="grid grid-cols-2 gap-2">
               {links.map((item) => {
@@ -261,8 +261,8 @@ export function Navbar() {
                     className={cn(
                       "rounded-xl px-3.5 py-2.5 text-sm font-medium transition-colors focus-ring",
                       active
-                        ? "bg-gold/15 text-gold"
-                        : "text-white/85 hover:bg-white/10 hover:text-white",
+                        ? "bg-gold/15 text-navy font-semibold"
+                        : "text-navy/80 hover:bg-navy/5 hover:text-navy",
                     )}
                   >
                     {item.label}
@@ -270,7 +270,7 @@ export function Navbar() {
                 );
               })}
             </nav>
-            <div className="flex flex-col sm:flex-row gap-3 pt-2 border-t border-gold/15">
+            <div className="flex flex-col sm:flex-row gap-3 pt-2 border-t border-navy/10">
               <NeoButton
                 href={globalData.navbar.cta.href}
                 variant="gold"
@@ -280,7 +280,7 @@ export function Navbar() {
                 {globalData.navbar.cta.label}
               </NeoButton>
               <NeoButton
-                variant="glass"
+                variant="outline"
                 className="w-full"
                 onClick={() => {
                   setMobileOpen(false);

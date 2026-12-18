@@ -6,13 +6,13 @@ import { NeoButton } from "@/components/NeoButton";
 export function DemoTriggerButton({
   label = "Book a Free Demo",
   interest,
-  variant = "glass",
+  variant = "blue",
   size = "lg",
   className,
 }: {
   label?: string;
   interest?: string;
-  variant?: "gold" | "glass" | "neo" | "outline";
+  variant?: "blue" | "gold" | "glass" | "neo" | "outline";
   size?: "sm" | "md" | "lg";
   className?: string;
 }) {

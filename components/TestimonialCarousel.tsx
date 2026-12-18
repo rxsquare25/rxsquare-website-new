@@ -17,7 +17,7 @@ export function TestimonialCarousel({ items }: { items: Testimonial[] }) {
     <div className="relative max-w-4xl mx-auto">
       <div className="glass rounded-3xl p-8 sm:p-12 relative overflow-hidden">
         <Quote
-          className="h-10 w-10 text-gold/50 mb-6"
+          className="h-10 w-10 text-gold/55 mb-6"
           aria-hidden="true"
         />
 

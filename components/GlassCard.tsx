@@ -48,7 +48,7 @@ export function GlassCard({
         !skipDefaultPadding && "p-6 sm:p-7",
         variant === "dark" ? "glass-dark text-white" : "glass text-foreground",
         hover &&
-          "transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-xl",
+          "transition-all duration-200 ease-out hover:-translate-y-0.5 hover:shadow-[0_14px_34px_rgb(11_18_32/0.08)] hover:border-teal/25",
         className,
       )}
     >
@@ -60,8 +60,8 @@ export function GlassCard({
             opacity: coords.active ? 1 : 0,
             background:
               variant === "dark"
-                ? `radial-gradient(320px circle at ${coords.x}px ${coords.y}px, rgb(var(--brand-primary) / 0.14), transparent 65%)`
-                : `radial-gradient(320px circle at ${coords.x}px ${coords.y}px, rgb(var(--brand-accent) / 0.1), transparent 65%)`,
+                ? `radial-gradient(320px circle at ${coords.x}px ${coords.y}px, rgb(var(--brand-accent) / 0.16), transparent 65%)`
+                : `radial-gradient(320px circle at ${coords.x}px ${coords.y}px, rgb(var(--brand-accent) / 0.06), transparent 65%)`,
           }}
         />
       )}

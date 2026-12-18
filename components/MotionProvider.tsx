@@ -54,7 +54,7 @@ export function MotionProvider({ children }: { children: React.ReactNode }) {
     <MotionConfig reducedMotion="user">
       <motion.div
         aria-hidden="true"
-        className="fixed top-0 left-0 right-0 z-50 h-[3px] origin-left bg-gradient-to-r from-gold via-teal to-gold pointer-events-none"
+        className="fixed top-0 left-0 right-0 z-50 h-[3px] origin-left bg-gradient-to-r from-blue via-gold to-blue pointer-events-none"
         style={{ scaleX }}
       />
       {children}

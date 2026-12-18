@@ -14,7 +14,7 @@ export default function NotFound() {
           <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-gold/15 text-gold mb-6">
             <Compass className="h-7 w-7" aria-hidden="true" />
           </div>
-          <p className="font-display text-sm font-semibold uppercase tracking-wider text-teal tabular-nums">
+          <p className="font-display text-sm font-semibold uppercase tracking-wider text-gold tabular-nums">
             Error 404
           </p>
           <h1 className="mt-2 font-display text-3xl sm:text-4xl font-bold text-white">

@@ -84,7 +84,7 @@ export function FloatingWidgets() {
                 />
               </label>
               <label className="flex items-center justify-between gap-2 text-navy/80 font-medium">
-                <span>Secondary (Navy)</span>
+                <span>Secondary (Charcoal)</span>
                 <input
                   type="color"
                   value={colors.secondary}
@@ -93,7 +93,7 @@ export function FloatingWidgets() {
                 />
               </label>
               <label className="flex items-center justify-between gap-2 text-navy/80 font-medium">
-                <span>Accent (Blue)</span>
+                <span>Accent (Amber)</span>
                 <input
                   type="color"
                   value={colors.accent}
