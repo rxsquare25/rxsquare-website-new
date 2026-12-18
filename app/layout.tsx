@@ -28,8 +28,8 @@ export const metadata: Metadata = {
   ...buildMetadata(globalData.seo, "/"),
   metadataBase: new URL(globalData.site.url),
   icons: {
-    icon: globalData.site.logo,
-    apple: globalData.site.logo,
+    icon: "/favicon.webp",
+    apple: "/favicon.webp",
   },
 };
 
