@@ -208,8 +208,8 @@ export default function HomePage() {
         <StaggerGrid className="mt-12 grid gap-6 lg:grid-cols-3">
           {featuredCourses.map((course) => (
             <StaggerItem key={course.slug}>
-              <GlassCard className="h-full p-0 overflow-hidden flex flex-col">
-                <div className="relative h-48 w-full overflow-hidden">
+              <GlassCard noPadding className="h-full flex flex-col">
+                <div className="relative h-48 w-full overflow-hidden rounded-t-2xl">
                   <SmartImage
                     src={course.image}
                     alt={course.title}

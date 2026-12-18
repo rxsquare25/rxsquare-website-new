@@ -21,6 +21,7 @@ export function SmartImage({
   fallbackLabel,
 }: SmartImageProps) {
   const [failed, setFailed] = useState(false);
+  const [loaded, setLoaded] = useState(false);
 
   if (!src || failed) {
     return (
@@ -43,15 +44,27 @@ export function SmartImage({
   }
 
   return (
-    <Image
-      src={src}
-      alt={alt}
-      width={940}
-      height={650}
-      priority={priority}
-      referrerPolicy="no-referrer"
-      onError={() => setFailed(true)}
-      className={cn("object-cover", className)}
-    />
+    <div className={cn("relative overflow-hidden bg-navy/10", className)}>
+      {!loaded && (
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 animate-pulse bg-gradient-to-br from-navy/15 via-navy/5 to-teal/10"
+        />
+      )}
+      <Image
+        src={src}
+        alt={alt}
+        width={940}
+        height={650}
+        priority={priority}
+        referrerPolicy="no-referrer"
+        onLoad={() => setLoaded(true)}
+        onError={() => setFailed(true)}
+        className={cn(
+          "h-full w-full object-cover transition-opacity duration-300",
+          loaded || priority ? "opacity-100" : "opacity-0",
+        )}
+      />
+    </div>
   );
 }

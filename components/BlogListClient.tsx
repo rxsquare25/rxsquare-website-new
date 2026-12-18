@@ -86,11 +86,12 @@ export function BlogListClient({ posts }: { posts: BlogPost[] }) {
           {filtered.map((post) => (
             <GlassCard
               key={post.slug}
-              className="h-full p-0 overflow-hidden flex flex-col"
+              noPadding
+              className="h-full flex flex-col"
             >
               <Link
                 href={`/blog/${post.slug}`}
-                className="relative h-48 w-full overflow-hidden block focus-ring"
+                className="relative h-48 w-full overflow-hidden rounded-t-2xl block focus-ring"
               >
                 <SmartImage
                   src={post.image}

@@ -138,8 +138,8 @@ export default function SoftwareDevelopmentPage() {
         <StaggerGrid className="mt-12 grid gap-8 lg:grid-cols-3">
           {softwareData.caseStudies.items.map((cs) => (
             <StaggerItem key={cs.title}>
-              <GlassCard className="h-full p-0 overflow-hidden flex flex-col">
-                <div className="relative h-48 w-full overflow-hidden">
+              <GlassCard noPadding className="h-full flex flex-col">
+                <div className="relative h-48 w-full overflow-hidden rounded-t-2xl">
                   <SmartImage
                     src={cs.image}
                     alt={`${cs.client} — ${cs.title}`}

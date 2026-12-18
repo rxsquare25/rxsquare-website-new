@@ -93,7 +93,7 @@ export function FloatingWidgets() {
                 />
               </label>
               <label className="flex items-center justify-between gap-2 text-navy/80 font-medium">
-                <span>Accent (Teal)</span>
+                <span>Accent (Blue)</span>
                 <input
                   type="color"
                   value={colors.accent}

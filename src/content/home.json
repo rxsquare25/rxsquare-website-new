@@ -13,7 +13,27 @@
     "primaryCta": { "label": "Get a Quote", "href": "/enquiry" },
     "secondaryCta": { "label": "Explore Training", "href": "/training" },
     "image": "/images/hero-rx-square.jpg",
-    "imageAlt": "Insurance professionals collaborating in a modern training session"
+    "imageAlt": "Insurance professionals collaborating in a modern training session",
+    "slides": [
+      {
+        "image": "/images/hero-rx-square.jpg",
+        "alt": "Insurance professionals collaborating in a modern training session",
+        "eyebrow": "01 · Insurance Training",
+        "caption": "IC-38, POSP & corporate underwriting batches"
+      },
+      {
+        "image": "/images/software-engineering.jpg",
+        "alt": "Software engineering team building insurance CRM and policy platforms",
+        "eyebrow": "02 · Custom Software",
+        "caption": "Policy management, agent portals & mobile apps"
+      },
+      {
+        "image": "/images/exam-preparation.jpg",
+        "alt": "Candidate practicing IRDAI mock tests and insurance exam question banks",
+        "eyebrow": "03 · Exam Preparation",
+        "caption": "10,000+ updated questions with 95% pass rate"
+      }
+    ]
   },
   "stats": [
     { "value": 5, "suffix": "+", "label": "Years of Experience" },

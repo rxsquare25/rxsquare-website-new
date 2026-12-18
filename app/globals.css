@@ -18,7 +18,7 @@
 :root {
   --brand-primary: 249 178 26;   /* brand gold   #F9B21A */
   --brand-secondary: 11 18 32;   /* deep navy    #0B1220 */
-  --brand-accent: 20 184 166;    /* teal accent  #14B8A6 */
+  --brand-accent: 79 124 255;    /* electric blue #4F7CFF */
 
   --background: 0 0% 100%;
   --foreground: 217 33% 9%;
@@ -32,7 +32,7 @@
   --secondary-foreground: 0 0% 100%;
   --muted: 220 14% 96%;
   --muted-foreground: 215 16% 40%;
-  --accent: 173 80% 40%;
+  --accent: 225 100% 65%;
   --accent-foreground: 0 0% 100%;
   --destructive: 0 84% 55%;
   --destructive-foreground: 0 0% 98%;
@@ -140,51 +140,51 @@
       inset -3px -3px 8px rgb(255 255 255 / 0.08);
   }
 
-  /* Primary gold neo CTA with rotating rainbow conic border */
+  /* Primary gold neo CTA with refined rotating shimmer border */
   .neo-gold {
     position: relative;
     border-radius: 1rem;
-    border: 2px solid transparent;
+    border: 1.5px solid transparent;
     background:
       linear-gradient(
         135deg,
-        rgb(var(--brand-primary)) 0%,
-        color-mix(in srgb, rgb(var(--brand-primary)) 78%, white 22%) 50%,
-        rgb(var(--brand-primary)) 100%
+        color-mix(in srgb, rgb(var(--brand-primary)) 86%, white 14%) 0%,
+        rgb(var(--brand-primary)) 55%,
+        color-mix(in srgb, rgb(var(--brand-primary)) 92%, rgb(var(--brand-secondary)) 8%) 100%
       ) padding-box,
       conic-gradient(
         from var(--border-angle),
-        rgb(var(--brand-primary)),
-        rgb(var(--brand-accent)),
-        #38bdf8,
-        #f472b6,
-        rgb(var(--brand-primary))
+        rgb(var(--brand-primary)) 0deg,
+        rgb(var(--brand-primary)) 215deg,
+        color-mix(in srgb, rgb(var(--brand-primary)) 35%, white 65%) 270deg,
+        rgb(var(--brand-accent)) 315deg,
+        rgb(var(--brand-primary)) 360deg
       ) border-box;
     color: rgb(var(--brand-secondary));
-    animation: border-spin 3.6s linear infinite;
+    animation: border-spin 3.8s linear infinite;
     box-shadow:
-      0 10px 26px rgb(var(--brand-primary) / 0.35),
+      0 10px 26px rgb(var(--brand-primary) / 0.32),
       0 4px 10px rgb(11 18 32 / 0.16),
       inset 0 1px 0 rgb(255 255 255 / 0.65);
     transition: box-shadow 180ms ease, transform 180ms ease, filter 180ms ease;
   }
   .neo-gold:hover {
     transform: translateY(-2px);
-    filter: brightness(1.05);
+    filter: brightness(1.04);
     box-shadow:
-      0 14px 32px rgb(var(--brand-primary) / 0.48),
-      0 6px 14px rgb(var(--brand-accent) / 0.22),
+      0 14px 32px rgb(var(--brand-primary) / 0.44),
+      0 6px 14px rgb(var(--brand-accent) / 0.24),
       inset 0 1px 0 rgb(255 255 255 / 0.75);
   }
   .neo-gold:active {
     transform: translateY(0);
     box-shadow:
-      inset 4px 4px 10px rgb(120 70 0 / 0.38),
+      inset 4px 4px 10px rgb(120 70 0 / 0.35),
       inset -3px -3px 8px rgb(255 255 255 / 0.4),
       0 4px 12px rgb(var(--brand-primary) / 0.25);
   }
 
-  /* Rotating rainbow border ring for secondary spotlight cards or buttons */
+  /* Rotating 3-color brand border ring */
   .neo-rainbow-border {
     border: 1.5px solid transparent;
     background:
@@ -193,8 +193,6 @@
         from var(--border-angle),
         rgb(var(--brand-primary)),
         rgb(var(--brand-accent)),
-        #38bdf8,
-        #f472b6,
         rgb(var(--brand-primary))
       ) border-box;
     animation: border-spin 4.5s linear infinite;

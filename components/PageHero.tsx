@@ -60,7 +60,7 @@ export function PageHero({
 
           {image && (
             <div className="lg:col-span-5">
-              <div className="relative h-64 sm:h-80 lg:h-full min-h-[260px] rounded-3xl overflow-hidden border border-white/15 shadow-2xl">
+              <div className="relative h-64 sm:h-80 lg:h-full min-h-[260px] rounded-3xl overflow-hidden shadow-[0_24px_60px_rgb(0_0_0/0.45)]">
                 <SmartImage
                   src={image}
                   alt={imageAlt || title}
@@ -69,7 +69,7 @@ export function PageHero({
                 />
                 <div
                   aria-hidden="true"
-                  className="absolute inset-0 bg-gradient-to-t from-navy/60 via-transparent to-transparent"
+                  className="pointer-events-none absolute inset-0 bg-gradient-to-t from-navy/75 via-navy/10 to-transparent shadow-[inset_0_0_32px_rgb(11_18_32/0.5)]"
                 />
               </div>
             </div>

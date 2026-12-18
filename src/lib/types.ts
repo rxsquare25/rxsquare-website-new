@@ -11,6 +11,13 @@ export interface Cta {
   href: string;
 }
 
+export interface HeroSlide {
+  image: string;
+  alt: string;
+  eyebrow: string;
+  caption: string;
+}
+
 export interface StatItem {
   value: number;
   suffix?: string;

@@ -52,9 +52,10 @@ export function ProjectsClient({
         {visible.map((project) => (
           <GlassCard
             key={project.title}
-            className="h-full p-0 overflow-hidden flex flex-col"
+            noPadding
+            className="h-full flex flex-col"
           >
-            <div className="relative h-52 w-full overflow-hidden">
+            <div className="relative h-52 w-full overflow-hidden rounded-t-2xl">
               <SmartImage
                 src={project.image}
                 alt={project.title}

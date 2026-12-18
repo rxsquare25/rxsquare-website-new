@@ -7,6 +7,7 @@ interface GlassCardProps {
   children: React.ReactNode;
   variant?: "light" | "dark";
   hover?: boolean;
+  noPadding?: boolean;
   className?: string;
 }
 
@@ -14,6 +15,7 @@ export function GlassCard({
   children,
   variant = "light",
   hover = true,
+  noPadding = false,
   className,
 }: GlassCardProps) {
   const ref = useRef<HTMLDivElement>(null);
@@ -33,13 +35,17 @@ export function GlassCard({
     });
   };
 
+  const skipDefaultPadding =
+    noPadding || (typeof className === "string" && /\bp-0\b/.test(className));
+
   return (
     <div
       ref={ref}
       onMouseMove={handleMove}
       onMouseLeave={() => setCoords((prev) => ({ ...prev, active: false }))}
       className={cn(
-        "relative rounded-2xl p-6 sm:p-7 overflow-hidden",
+        "relative rounded-2xl overflow-hidden",
+        !skipDefaultPadding && "p-6 sm:p-7",
         variant === "dark" ? "glass-dark text-white" : "glass text-foreground",
         hover &&
           "transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-xl",
